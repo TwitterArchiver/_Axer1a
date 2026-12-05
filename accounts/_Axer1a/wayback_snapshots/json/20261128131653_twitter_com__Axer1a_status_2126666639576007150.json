@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2126309936741376000"
+      ],
+      "media_source_tweet_id": [
+        "2126309946438590659"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2126666639576007150",
+    "created_at": "2026-11-28T13:16:53.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T14:16:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126666639576007150"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1926113977798479873",
+          "start": 3,
+          "username": "ckchiki4"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GgqheoFwXN",
+          "end": 52,
+          "expanded_url": "https://x.com/ckchiki4/status/2126309946438590659/photo/1",
+          "media_key": "16_2126309936741376000",
+          "start": 29,
+          "url": "https://t.co/GgqheoFwXN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126666639576007150",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "16_2126309936741376000"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 469
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126309946438590659",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ckchiki4: オンゲキムズすぎて普通にこれ https://t.co/GgqheoFwXN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "16_2126309936741376000",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYIrny3aYAAoQdb.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYIrny3aYAAoQdb.mp4"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2126309936741376000"
+          ],
+          "media_source_tweet_id": [
+            "2126309946438590659"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2126666639576007150",
+        "created_at": "2026-11-28T13:16:53.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T14:16:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126666639576007150"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1926113977798479873",
+              "start": 3,
+              "username": "ckchiki4"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GgqheoFwXN",
+              "end": 52,
+              "expanded_url": "https://x.com/ckchiki4/status/2126309946438590659/photo/1",
+              "media_key": "16_2126309936741376000",
+              "start": 29,
+              "url": "https://t.co/GgqheoFwXN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126666639576007150",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "16_2126309936741376000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 469
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126309946438590659",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ckchiki4: オンゲキムズすぎて普通にこれ https://t.co/GgqheoFwXN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2126309936741376000"
+          ]
+        },
+        "author_id": "1926113977798479873",
+        "conversation_id": "2126309946438590659",
+        "created_at": "2026-11-27T13:39:30.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T14:39:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126309946438590659"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GgqheoFwXN",
+              "end": 38,
+              "expanded_url": "https://x.com/ckchiki4/status/2126309946438590659/photo/1",
+              "media_key": "16_2126309936741376000",
+              "start": 15,
+              "url": "https://t.co/GgqheoFwXN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126309946438590659",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "16_2126309936741376000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 285,
+          "impression_count": 100115,
+          "like_count": 4076,
+          "quote_count": 27,
+          "reply_count": 5,
+          "retweet_count": 469
+        },
+        "reply_settings": "everyone",
+        "text": "オンゲキムズすぎて普通にこれ https://t.co/GgqheoFwXN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 💊&🩸/药理学习中  不卖东西不出售物质 hrt2026.1 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 42,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2126666639576007150",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1136,
+          "following_count": 2120,
+          "like_count": 103637,
+          "listed_count": 0,
+          "media_count": 473,
+          "tweet_count": 6117
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-24T03:12:18.000Z",
+        "description": "HYPER喰種RUSHを獲得するんだ。 main @ckchiki3 2027.04.　〜2031.09.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 25,
+                "username": "ckchiki3"
+              }
+            ]
+          }
+        },
+        "id": "1926113977798479873",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126663957817774328",
+        "name": "ちきさぶ",
+        "pinned_tweet_id": "2124907151512723922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1926113977798479873/1795628929",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123958456013164544/9BA5fHv3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 242,
+          "following_count": 262,
+          "like_count": 17050,
+          "listed_count": 0,
+          "media_count": 885,
+          "tweet_count": 5894
+        },
+        "url": "",
+        "username": "ckchiki4",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

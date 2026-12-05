@@ -1,0 +1,457 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112451013886234624",
+        "3_2112451013903015936",
+        "3_2112451013903069184",
+        "3_2112451013898874880"
+      ],
+      "media_source_tweet_id": [
+        "2112451020341272636",
+        "2112451020341272636",
+        "2112451020341272636",
+        "2112451020341272636"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2112488513132494905",
+    "created_at": "2026-10-20T10:18:04.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T11:18:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112488513132494905"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2105063876282998785",
+          "start": 3,
+          "username": "s_sot_001"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/PrmmR1yV9c",
+          "end": 74,
+          "expanded_url": "https://x.com/s_sot_001/status/2112451020341272636/photo/1",
+          "media_key": "3_2112451013886234624",
+          "start": 51,
+          "url": "https://t.co/PrmmR1yV9c"
+        },
+        {
+          "display_url": "pic.x.com/PrmmR1yV9c",
+          "end": 74,
+          "expanded_url": "https://x.com/s_sot_001/status/2112451020341272636/photo/1",
+          "media_key": "3_2112451013903015936",
+          "start": 51,
+          "url": "https://t.co/PrmmR1yV9c"
+        },
+        {
+          "display_url": "pic.x.com/PrmmR1yV9c",
+          "end": 74,
+          "expanded_url": "https://x.com/s_sot_001/status/2112451020341272636/photo/1",
+          "media_key": "3_2112451013903069184",
+          "start": 51,
+          "url": "https://t.co/PrmmR1yV9c"
+        },
+        {
+          "display_url": "pic.x.com/PrmmR1yV9c",
+          "end": 74,
+          "expanded_url": "https://x.com/s_sot_001/status/2112451020341272636/photo/1",
+          "media_key": "3_2112451013898874880",
+          "start": 51,
+          "url": "https://t.co/PrmmR1yV9c"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112488513132494905",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2112451013886234624"
+      },
+      {
+        "media_key": "3_2112451013903015936"
+      },
+      {
+        "media_key": "3_2112451013903069184"
+      },
+      {
+        "media_key": "3_2112451013898874880"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 76
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112451020341272636",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @s_sot_001: 💊お薬擬人化💊\nブロン金パブ\n↓\nレタスメジコン\n↓\nエスタ\n\n1/3 https://t.co/PrmmR1yV9c"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2112451013886234624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDvAUAaUAAI6pj.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112451013903015936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDvAUEaYAAW5Ia.jpg",
+        "width": 1314
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2112451013903069184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDvAUEbMAAUxoS.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2112451013898874880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDvAUDbMAAZPnM.jpg",
+        "width": 1314
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112451013886234624",
+            "3_2112451013903015936",
+            "3_2112451013903069184",
+            "3_2112451013898874880"
+          ],
+          "media_source_tweet_id": [
+            "2112451020341272636",
+            "2112451020341272636",
+            "2112451020341272636",
+            "2112451020341272636"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2112488513132494905",
+        "created_at": "2026-10-20T10:18:04.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T11:18:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112488513132494905"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2105063876282998785",
+              "start": 3,
+              "username": "s_sot_001"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/PrmmR1yV9c",
+              "end": 74,
+              "expanded_url": "https://x.com/s_sot_001/status/2112451020341272636/photo/1",
+              "media_key": "3_2112451013886234624",
+              "start": 51,
+              "url": "https://t.co/PrmmR1yV9c"
+            },
+            {
+              "display_url": "pic.x.com/PrmmR1yV9c",
+              "end": 74,
+              "expanded_url": "https://x.com/s_sot_001/status/2112451020341272636/photo/1",
+              "media_key": "3_2112451013903015936",
+              "start": 51,
+              "url": "https://t.co/PrmmR1yV9c"
+            },
+            {
+              "display_url": "pic.x.com/PrmmR1yV9c",
+              "end": 74,
+              "expanded_url": "https://x.com/s_sot_001/status/2112451020341272636/photo/1",
+              "media_key": "3_2112451013903069184",
+              "start": 51,
+              "url": "https://t.co/PrmmR1yV9c"
+            },
+            {
+              "display_url": "pic.x.com/PrmmR1yV9c",
+              "end": 74,
+              "expanded_url": "https://x.com/s_sot_001/status/2112451020341272636/photo/1",
+              "media_key": "3_2112451013898874880",
+              "start": 51,
+              "url": "https://t.co/PrmmR1yV9c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112488513132494905",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112451013886234624"
+          },
+          {
+            "media_key": "3_2112451013903015936"
+          },
+          {
+            "media_key": "3_2112451013903069184"
+          },
+          {
+            "media_key": "3_2112451013898874880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 76
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112451020341272636",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @s_sot_001: 💊お薬擬人化💊\nブロン金パブ\n↓\nレタスメジコン\n↓\nエスタ\n\n1/3 https://t.co/PrmmR1yV9c"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112451013886234624",
+            "3_2112451013903015936",
+            "3_2112451013903069184",
+            "3_2112451013898874880"
+          ]
+        },
+        "author_id": "2105063876282998785",
+        "conversation_id": "2112451020341272636",
+        "created_at": "2026-10-20T07:49:05.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T08:49:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112451020341272636"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PrmmR1yV9c",
+              "end": 59,
+              "expanded_url": "https://x.com/s_sot_001/status/2112451020341272636/photo/1",
+              "media_key": "3_2112451013886234624",
+              "start": 36,
+              "url": "https://t.co/PrmmR1yV9c"
+            },
+            {
+              "display_url": "pic.x.com/PrmmR1yV9c",
+              "end": 59,
+              "expanded_url": "https://x.com/s_sot_001/status/2112451020341272636/photo/1",
+              "media_key": "3_2112451013903015936",
+              "start": 36,
+              "url": "https://t.co/PrmmR1yV9c"
+            },
+            {
+              "display_url": "pic.x.com/PrmmR1yV9c",
+              "end": 59,
+              "expanded_url": "https://x.com/s_sot_001/status/2112451020341272636/photo/1",
+              "media_key": "3_2112451013903069184",
+              "start": 36,
+              "url": "https://t.co/PrmmR1yV9c"
+            },
+            {
+              "display_url": "pic.x.com/PrmmR1yV9c",
+              "end": 59,
+              "expanded_url": "https://x.com/s_sot_001/status/2112451020341272636/photo/1",
+              "media_key": "3_2112451013898874880",
+              "start": 36,
+              "url": "https://t.co/PrmmR1yV9c"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112451020341272636",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112451013886234624"
+          },
+          {
+            "media_key": "3_2112451013903015936"
+          },
+          {
+            "media_key": "3_2112451013903069184"
+          },
+          {
+            "media_key": "3_2112451013898874880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 164,
+          "impression_count": 10181,
+          "like_count": 554,
+          "quote_count": 24,
+          "reply_count": 1,
+          "retweet_count": 76
+        },
+        "reply_settings": "everyone",
+        "text": "💊お薬擬人化💊\nブロン金パブ\n↓\nレタスメジコン\n↓\nエスタ\n\n1/3 https://t.co/PrmmR1yV9c"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2112488513132494905",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1056,
+          "following_count": 2078,
+          "like_count": 96119,
+          "listed_count": 0,
+          "media_count": 457,
+          "tweet_count": 5822
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-29T22:36:27.000Z",
+        "description": "ファンアなど #塩田蛙のおくすり箱",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 17,
+                "start": 7,
+                "tag": "塩田蛙のおくすり箱"
+              }
+            ]
+          }
+        },
+        "id": "2105063876282998785",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112451041862299870",
+        "name": "塩田蛙@元東雲蛙",
+        "pinned_tweet_id": "2105208716232651192",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105076674828361728/NswgZmJf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 407,
+          "following_count": 13,
+          "like_count": 6,
+          "listed_count": 2,
+          "media_count": 4,
+          "tweet_count": 12
+        },
+        "url": "",
+        "username": "s_sot_001",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

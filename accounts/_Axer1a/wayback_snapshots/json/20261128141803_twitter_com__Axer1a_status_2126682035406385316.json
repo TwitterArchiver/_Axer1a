@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2126593463580053776",
+    "created_at": "2026-11-28T14:18:03.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T15:18:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126682035406385316"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1812304729432838144",
+          "start": 0,
+          "username": "hm747474"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126682035406385316",
+    "in_reply_to_user_id": "1812304729432838144",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126593463580053776",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hm747474 ㊗️"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3075,
+        "media_key": "3_2126593446140063744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMteNraMAAANsZ.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2126593463580053776",
+        "created_at": "2026-11-28T14:18:03.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T15:18:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126682035406385316"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1812304729432838144",
+              "start": 0,
+              "username": "hm747474"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126682035406385316",
+        "in_reply_to_user_id": "1812304729432838144",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126593463580053776",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hm747474 ㊗️"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126593446140063744"
+          ]
+        },
+        "author_id": "1812304729432838144",
+        "conversation_id": "2126593463580053776",
+        "created_at": "2026-11-28T08:26:06.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T09:26:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126593463580053776"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Hjj1rNXGq7",
+              "end": 31,
+              "expanded_url": "https://x.com/hm747474/status/2126593463580053776/photo/1",
+              "media_key": "3_2126593446140063744",
+              "start": 8,
+              "url": "https://t.co/Hjj1rNXGq7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126593463580053776",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2126593446140063744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 174,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "煤球睡相很好的 https://t.co/Hjj1rNXGq7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 💊&🩸/药理学习中  不卖东西不出售物质 hrt2026.1 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 42,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2126682035406385316",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1135,
+          "following_count": 2120,
+          "like_count": 103641,
+          "listed_count": 0,
+          "media_count": 473,
+          "tweet_count": 6118
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-14T01:55:01.000Z",
+        "description": "OD自伤｜LGBTQ+全友好｜负能混乱会自相矛盾｜一个暮暮@Mumula379528｜第二人格@420huimu\n酷拉皮卡全肯定♡永远喜欢黄发神职人员眼镜\n喜欢温柔的人。会屏蔽观点不同的人 不喜欢我的请b",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 29,
+                "username": "Mumula379528"
+              },
+              {
+                "end": 56,
+                "start": 47,
+                "username": "420huimu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/huimu4201",
+                "end": 23,
+                "expanded_url": "https://ngl.link/huimu4201",
+                "start": 0,
+                "url": "https://t.co/oipIneyJSB"
+              }
+            ]
+          }
+        },
+        "id": "1812304729432838144",
+        "is_identity_verified": false,
+        "location": "提问箱",
+        "most_recent_tweet_id": "2126681825942876439",
+        "name": "回木",
+        "pinned_tweet_id": "2117650390892396614",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1812304729432838144/1742315179",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008334036159090688/E-dxw_RT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1005,
+          "following_count": 937,
+          "like_count": 47061,
+          "listed_count": 0,
+          "media_count": 260,
+          "tweet_count": 11274
+        },
+        "url": "https://t.co/oipIneyJSB",
+        "username": "hm747474",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

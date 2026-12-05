@@ -1,0 +1,210 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128406215369924608"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2128406228942594414",
+    "created_at": "2026-12-03T08:29:23.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T09:29:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128406228942594414"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/v8daIbTrFb",
+          "end": 48,
+          "expanded_url": "https://x.com/_Axer1a/status/2128406228942594414/photo/1",
+          "media_key": "3_2128406215369924608",
+          "start": 25,
+          "url": "https://t.co/v8daIbTrFb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128406228942594414",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2128406215369924608"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "汉堡王你不是会搞产品吗能不能别弄你那鸡堡和联动了 https://t.co/v8daIbTrFb"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2304,
+        "media_key": "3_2128406215369924608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYmeLRTboAAOfGx.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128406215369924608"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2128406228942594414",
+        "created_at": "2026-12-03T08:29:23.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T09:29:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128406228942594414"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/v8daIbTrFb",
+              "end": 48,
+              "expanded_url": "https://x.com/_Axer1a/status/2128406228942594414/photo/1",
+              "media_key": "3_2128406215369924608",
+              "start": 25,
+              "url": "https://t.co/v8daIbTrFb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128406228942594414",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128406215369924608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "汉堡王你不是会搞产品吗能不能别弄你那鸡堡和联动了 https://t.co/v8daIbTrFb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 非健全 💊&🩸&🐦&🍥/药理学习中/病み垢  不卖东西不出售物质 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 44,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2128406228942594414",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2127790021998706756",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1137,
+          "following_count": 2122,
+          "like_count": 104162,
+          "listed_count": 0,
+          "media_count": 484,
+          "tweet_count": 6179
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

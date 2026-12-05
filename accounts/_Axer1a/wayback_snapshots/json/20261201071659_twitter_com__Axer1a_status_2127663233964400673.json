@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2127663233964400673",
+    "created_at": "2026-12-01T07:16:59.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T08:16:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127663233964400673"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ManTian99501/s…",
+          "end": 45,
+          "expanded_url": "https://twitter.com/ManTian99501/status/2127656050056994918",
+          "start": 22,
+          "url": "https://t.co/cW1HuXTM0s"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127663233964400673",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127656050056994918",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "日益下降的智商让我无法学习，近乎要了我的命 https://t.co/cW1HuXTM0s"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2127663233964400673",
+        "created_at": "2026-12-01T07:16:59.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T08:16:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127663233964400673"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ManTian99501/s…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/ManTian99501/status/2127656050056994918",
+              "start": 22,
+              "url": "https://t.co/cW1HuXTM0s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127663233964400673",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127656050056994918",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "日益下降的智商让我无法学习，近乎要了我的命 https://t.co/cW1HuXTM0s"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1835112020007596032",
+        "conversation_id": "2127656050056994918",
+        "created_at": "2026-12-01T06:48:26.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T07:48:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127656050056994918"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rurika2006/sta…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/rurika2006/status/2127635263396737024",
+              "start": 15,
+              "url": "https://t.co/W4l9SSWZer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127656050056994918",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 2,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127635263396737024",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "日益下降的智商几乎要了我的命 https://t.co/W4l9SSWZer"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 💊&🩸/药理学习中  不卖东西不出售物质 hrt2026.1 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 42,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2127663233964400673",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1137,
+          "following_count": 2122,
+          "like_count": 103923,
+          "listed_count": 0,
+          "media_count": 475,
+          "tweet_count": 6128
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-15T00:23:18.000Z",
+        "description": "私の居ない将来に どうぞよろしく伝えて頂戴いね",
+        "id": "1835112020007596032",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2127656050056994918",
+        "name": "天滿",
+        "pinned_tweet_id": "2117848195221127522",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060771474903076864/gOlIla94_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 739,
+          "following_count": 1699,
+          "like_count": 23807,
+          "listed_count": 3,
+          "media_count": 281,
+          "tweet_count": 2504
+        },
+        "url": "",
+        "username": "ManTian99501",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2125813659784159540",
+    "created_at": "2026-11-26T04:47:26.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T05:47:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125813659784159540"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/nomi9724/statu…",
+          "end": 53,
+          "expanded_url": "https://twitter.com/nomi9724/status/2124574657772921158",
+          "start": 30,
+          "url": "https://t.co/tSp5IgQ43a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125813659784159540",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124574657772921158",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "有没有可能我反跨的本质并没有改变只是因为自恨而选择成为跨➗ https://t.co/tSp5IgQ43a"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2125813659784159540",
+        "created_at": "2026-11-26T04:47:26.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T05:47:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125813659784159540"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nomi9724/statu…",
+              "end": 53,
+              "expanded_url": "https://twitter.com/nomi9724/status/2124574657772921158",
+              "start": 30,
+              "url": "https://t.co/tSp5IgQ43a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125813659784159540",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124574657772921158",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有没有可能我反跨的本质并没有改变只是因为自恨而选择成为跨➗ https://t.co/tSp5IgQ43a"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1559445629004300290",
+        "conversation_id": "2124574657772921158",
+        "created_at": "2026-11-22T18:44:05.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T19:44:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124574657772921158"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124574657772921158",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 9174,
+          "like_count": 58,
+          "quote_count": 4,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "论自恨\n\n跨圈中有一种期待大家能自爱的倾向：我们要自爱，不要向反跨叙事倒戈\n\n这个愿景很好，然而，实践上会出现问题：“我仍然自恨，连自恨都改不过来，我玷污了群体，二次传播反跨叙事，我不配当跨”\n\n好难解决的问题\n\n我现在想，自爱的第一步可能就是大大方方自恨"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 💊&🩸/药理学习中  不卖东西不出售物质 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 32,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2125813659784159540",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1130,
+          "following_count": 2115,
+          "like_count": 103441,
+          "listed_count": 0,
+          "media_count": 473,
+          "tweet_count": 6091
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-16T07:43:26.000Z",
+        "description": "05年初丨amab丨性别成迷丨求女性称呼丨抽象含补26.11.14丨hrt纠结TV丨人格连续性极差丨灰浪漫丨AuDHD丨INFJ丨不墙内不线下丨阴湿男大长相丨快餐化文史哲享受者丨V曲丨自动发送安慰和祝福的bot丨挣扎着前进丨\n\n天堂必须是倒置的\n\n匿名信箱：https://t.co/CaN9KZ9L4q\n频道↓",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nomi97241",
+                "end": 152,
+                "expanded_url": "https://ngl.link/nomi97241",
+                "start": 129,
+                "url": "https://t.co/CaN9KZ9L4q"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+hS5ZisWvZZRjM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+hS5ZisWvZZRjMmM5",
+                "start": 0,
+                "url": "https://t.co/RPhbrGWLQF"
+              }
+            ]
+          }
+        },
+        "id": "1559445629004300290",
+        "is_identity_verified": false,
+        "location": "墙内，某大学",
+        "most_recent_tweet_id": "2125802007365906479",
+        "name": "Nomi9724🏳️‍⚧️",
+        "pinned_tweet_id": "2124215359599452649",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119859624086327296/-Q6PskLd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1432,
+          "following_count": 2703,
+          "like_count": 19141,
+          "listed_count": 1,
+          "media_count": 47,
+          "tweet_count": 3378
+        },
+        "url": "https://t.co/RPhbrGWLQF",
+        "username": "nomi9724",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2118542002229072178",
+    "created_at": "2026-11-06T03:12:28.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T04:12:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118542002229072178"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2045572203497000960",
+          "start": 3,
+          "username": "happydayttt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118542002229072178",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118478496855142449",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @happydayttt: 我买你妈逼美股，整天跟我说美股多牛逼多牛逼，他妈的1200的美光我买了，2300的闪迪我也入了，130的英特尔到现在还拿着。\n你妈逼的我一买进去大环境就崩了？我他妈是那个破坏大环境的人？\n你妈逼的看看人家大A，今天科创板全是20cm的涨停，你妈…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2118542002229072178",
+        "created_at": "2026-11-06T03:12:28.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T04:12:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118542002229072178"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2045572203497000960",
+              "start": 3,
+              "username": "happydayttt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118542002229072178",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118478496855142449",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @happydayttt: 我买你妈逼美股，整天跟我说美股多牛逼多牛逼，他妈的1200的美光我买了，2300的闪迪我也入了，130的英特尔到现在还拿着。\n你妈逼的我一买进去大环境就崩了？我他妈是那个破坏大环境的人？\n你妈逼的看看人家大A，今天科创板全是20cm的涨停，你妈…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2045572203497000960",
+        "conversation_id": "2118478496855142449",
+        "created_at": "2026-11-05T23:00:07.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T00:00:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118478496855142449"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118478496855142449",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 53460,
+          "like_count": 284,
+          "quote_count": 7,
+          "reply_count": 68,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "我买你妈逼美股，整天跟我说美股多牛逼多牛逼，他妈的1200的美光我买了，2300的闪迪我也入了，130的英特尔到现在还拿着。\n你妈逼的我一买进去大环境就崩了？我他妈是那个破坏大环境的人？\n你妈逼的看看人家大A，今天科创板全是20cm的涨停，你妈逼的美股还在跌，我买买买，买你妈逼美股啊。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2118542002229072178",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1106,
+          "following_count": 2105,
+          "like_count": 99301,
+          "listed_count": 0,
+          "media_count": 463,
+          "tweet_count": 5935
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-18T18:37:12.000Z",
+        "description": "美股退钱，我不玩了。",
+        "id": "2045572203497000960",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118500070463287687",
+        "name": "民主党受害者",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045572203497000960/1788048471",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118160076712407040/WIB9la6U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 948,
+          "following_count": 101,
+          "like_count": 600,
+          "listed_count": 1,
+          "media_count": 27,
+          "tweet_count": 398
+        },
+        "url": "",
+        "username": "happydayttt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

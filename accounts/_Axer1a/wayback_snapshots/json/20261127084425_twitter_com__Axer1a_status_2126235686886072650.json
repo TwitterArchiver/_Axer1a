@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2126143172137062497",
+    "created_at": "2026-11-27T08:44:25.000Z",
+    "display_text_range": [
+      16,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T09:44:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126235686886072650"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1872205117686181888",
+          "start": 0,
+          "username": "SUOMINGBTC4444"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126235686886072650",
+    "in_reply_to_user_id": "1872205117686181888",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126143172137062497",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SUOMINGBTC4444 只要你xp足够小众就可以不被认为是色图"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2126143172137062497",
+        "created_at": "2026-11-27T08:44:25.000Z",
+        "display_text_range": [
+          16,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:44:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126235686886072650"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1872205117686181888",
+              "start": 0,
+              "username": "SUOMINGBTC4444"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126235686886072650",
+        "in_reply_to_user_id": "1872205117686181888",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126143172137062497",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SUOMINGBTC4444 只要你xp足够小众就可以不被认为是色图"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1872205117686181888",
+        "conversation_id": "2126143172137062497",
+        "created_at": "2026-11-27T02:36:48.000Z",
+        "display_text_range": [
+          0,
+          165
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T03:36:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126143172137062497"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126143172137062497",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 250,
+          "impression_count": 63182,
+          "like_count": 212,
+          "quote_count": 0,
+          "reply_count": 22,
+          "retweet_count": 14
+        },
+        "reply_settings": "everyone",
+        "text": "关于生成色情和NSFW图片，不同AI的反应\n\nChatGPT：绝对不行，没有漏洞可钻\n\nClaude：没有生图能力......\n\nGemini：只能打打擦边球\n\nGrok:\n2025年：提示词到位，还是可以生成一些，但是要“抽奖”，生成的质量参差不齐\n\n2026年：擦边球可以，更进一步需要非常大的运气\n\n真正可以生成它们的AI："
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 💊&🩸/药理学习中  不卖东西不出售物质 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 32,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2126235686886072650",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1136,
+          "following_count": 2116,
+          "like_count": 103527,
+          "listed_count": 0,
+          "media_count": 473,
+          "tweet_count": 6097
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-26T08:57:54.000Z",
+        "description": "搞流量/搞钱/流量提升探索ing\n\nAI|信息差|美股|币圈|资讯|有趣知识|赚美元",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/deepseeksousuo",
+                "end": 23,
+                "expanded_url": "https://t.me/deepseeksousuo",
+                "start": 0,
+                "url": "https://t.co/G3jljgoLV3"
+              }
+            ]
+          }
+        },
+        "id": "1872205117686181888",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2126201054362784195",
+        "name": "SUOMING锁暝",
+        "pinned_tweet_id": "2126143172137062497",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1872205117686181888/1795070754",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123306749973483520/gYalsMZ0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12318,
+          "following_count": 8093,
+          "like_count": 35471,
+          "listed_count": 5,
+          "media_count": 802,
+          "tweet_count": 12789
+        },
+        "url": "https://t.co/G3jljgoLV3",
+        "username": "SUOMINGBTC4444",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

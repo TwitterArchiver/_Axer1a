@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2118300116067225621",
+    "created_at": "2026-11-05T12:35:24.000Z",
+    "display_text_range": [
+      8,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T13:35:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118321279984194041"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2034502237662363648",
+          "start": 0,
+          "username": "BG5JKN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118321279984194041",
+    "in_reply_to_user_id": "2034502237662363648",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118300116067225621",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BG5JKN 这都列管你国那么多中年神经痛患者怎么办，普瑞这个一线用药没了还剩啥"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2118300116067225621",
+        "created_at": "2026-11-05T12:35:24.000Z",
+        "display_text_range": [
+          8,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T13:35:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118321279984194041"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2034502237662363648",
+              "start": 0,
+              "username": "BG5JKN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118321279984194041",
+        "in_reply_to_user_id": "2034502237662363648",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118300116067225621",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BG5JKN 这都列管你国那么多中年神经痛患者怎么办，普瑞这个一线用药没了还剩啥"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2034502237662363648",
+        "conversation_id": "2118300116067225621",
+        "created_at": "2026-11-05T11:11:18.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T12:11:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118300116067225621"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118300116067225621",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 352,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "怎么最近都在传普瑞巴林要列管啊？真要飞升精二了吗😢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2118321279984194041",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1099,
+          "following_count": 2101,
+          "like_count": 99101,
+          "listed_count": 0,
+          "media_count": 462,
+          "tweet_count": 5914
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-19T05:28:33.000Z",
+        "description": "“你愿意做我的森田必胜吗”\n\nINFP",
+        "id": "2034502237662363648",
+        "is_identity_verified": false,
+        "location": "江西省精神卫生中心",
+        "most_recent_tweet_id": "2118318561005609331",
+        "name": "夜阑墨清凛",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034502237662363648/1776062094",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2043578570673688576/2g7Y-HaR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 156,
+          "like_count": 874,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 60
+        },
+        "url": "",
+        "username": "BG5JKN",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

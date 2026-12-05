@@ -1,0 +1,417 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Television shows from around the world",
+          "id": "3",
+          "name": "TV Shows"
+        },
+        "entity": {
+          "id": "10034935946",
+          "name": "NHKスペシャル"
+        }
+      }
+    ],
+    "conversation_id": "2109933518822498502",
+    "created_at": "2026-10-13T09:05:26.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T10:05:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109933518822498502"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/nhk_n_sp/statu…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/nhk_n_sp/status/2109267783129387301",
+          "start": 12,
+          "url": "https://t.co/Dezlwrs6OL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109933518822498502",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109267783129387301",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "日服才更新到这个版本吗 https://t.co/Dezlwrs6OL"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 60060,
+        "height": 1080,
+        "media_key": "13_2109267539117436928",
+        "preview_image_url": "https://pbs.twimg.com/media/HUWfxswb0AAhaHx.jpg",
+        "public_metrics": {
+          "view_count": 59729
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109267539117436928/vid/avc1/480x270/BbzP-Whxow9v0jac.mp4?tag=16"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109267539117436928/pl/-rwLorOXEt35ARCp.m3u8?tag=16&v=cfc"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109267539117436928/vid/avc1/640x360/JW3zfB7xuKAi0xDl.mp4?tag=16"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109267539117436928/vid/avc1/1280x720/uQx401vKPEyCD4fh.mp4?tag=16"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109267539117436928/vid/avc1/1920x1080/6kJ607I-L20k6mKx.mp4?tag=16"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10034935946",
+              "name": "NHKスペシャル"
+            }
+          }
+        ],
+        "conversation_id": "2109933518822498502",
+        "created_at": "2026-10-13T09:05:26.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T10:05:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109933518822498502"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nhk_n_sp/statu…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/nhk_n_sp/status/2109267783129387301",
+              "start": 12,
+              "url": "https://t.co/Dezlwrs6OL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109933518822498502",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109267783129387301",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "日服才更新到这个版本吗 https://t.co/Dezlwrs6OL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109267539117436928"
+          ]
+        },
+        "author_id": "180664599",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "10034935946",
+              "name": "NHKスペシャル"
+            }
+          },
+          {
+            "domain": {
+              "description": "News Categories like Entertainment or Technology",
+              "id": "69",
+              "name": "News Vertical"
+            },
+            "entity": {
+              "id": "1192881321577598977",
+              "name": "Japan national news"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1192881321577598977",
+              "name": "Japan national news"
+            }
+          }
+        ],
+        "conversation_id": "2109267783129387301",
+        "created_at": "2026-10-11T13:00:02.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T14:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109267783129387301"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 14,
+              "start": 5,
+              "tag": "NHKスペシャル"
+            }
+          ],
+          "urls": [
+            {
+              "description": "【NHK】薬を過剰に摂取する「オーバードーズ」。今、せき止め薬や風邪薬などの「市販薬」乱用が若者の間で広がっている。最新調査では、過去1年間に市販薬を乱用した15歳から29歳は推定8万7千人。命に関わる深刻な事態が起きていることも取材で分かってきた。SNSで拡散されるオーバードーズの情報、誰でも手に入れられる市販薬の便利さ・・・。国は購入の利便性に配慮しながら規制を強化。若者を守るための模索の現場も伝える。",
+              "display_url": "web.nhk/tv/an/special/…",
+              "end": 81,
+              "expanded_url": "https://www.web.nhk/tv/an/special/pl/series-tep-2NY2QQLPM3/ep/MFIZ6ZSE6B?cid=nsphk-tw-261018-1",
+              "images": [
+                {
+                  "height": 720,
+                  "url": "https://pbs.twimg.com/news_img/2109267793808072705/dfziXbW2?format=jpg&name=orig",
+                  "width": 1280
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2109267793808072705/dfziXbW2?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 58,
+              "status": 200,
+              "title": "オーバードーズ 市販薬乱用 〜若者の命をどう守る〜 | NHKスペシャル",
+              "unwound_url": "https://www.web.nhk/tv/an/special/pl/series-tep-2NY2QQLPM3/ep/MFIZ6ZSE6B?cid=nsphk-tw-261018-1",
+              "url": "https://t.co/mebmRthTo5"
+            },
+            {
+              "display_url": "pic.x.com/R5A9iAjCaJ",
+              "end": 105,
+              "expanded_url": "https://x.com/nhk_n_sp/status/2109267783129387301/video/1",
+              "media_key": "13_2109267539117436928",
+              "start": 82,
+              "url": "https://t.co/R5A9iAjCaJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109267783129387301",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2109267539117436928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 431,
+          "impression_count": 147506,
+          "like_count": 1296,
+          "quote_count": 259,
+          "reply_count": 9,
+          "retweet_count": 277
+        },
+        "reply_settings": "everyone",
+        "text": "【次回の #NHKスペシャル 】\nオーバードーズ 市販薬乱用\n～若者の命をどう守る～\n\n18(日)夜9時～[総合]\nhttps://t.co/mebmRthTo5 https://t.co/R5A9iAjCaJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2109933518822498502",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1045,
+          "following_count": 2071,
+          "like_count": 94318,
+          "listed_count": 0,
+          "media_count": 457,
+          "tweet_count": 5796
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-08-20T04:53:31.000Z",
+        "description": "「NHKスペシャル」（日曜夜９時：総合）と「未解決事件」の公式アカウント。番組テーマや見どころ、関連テーマの番組などをお伝えします。緊急ニュース等が発生した場合には、放送予定が変更になる場合があります。\n▼利用規約→https://t.co/SZEV7mcLn4 ▼フォローの考え方→https://t.co/n0SslexTnu",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "nhk.jp/rules",
+                "end": 131,
+                "expanded_url": "http://nhk.jp/rules",
+                "start": 108,
+                "url": "https://t.co/SZEV7mcLn4"
+              },
+              {
+                "display_url": "nhk.jp/sns-follow",
+                "end": 165,
+                "expanded_url": "http://nhk.jp/sns-follow",
+                "start": 142,
+                "url": "https://t.co/n0SslexTnu"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nhk.jp/p/special/ts/2…",
+                "end": 23,
+                "expanded_url": "https://www.nhk.jp/p/special/ts/2NY2QQLPM3/",
+                "start": 0,
+                "url": "https://t.co/4Yw9iMS3Sv"
+              }
+            ]
+          }
+        },
+        "id": "180664599",
+        "is_identity_verified": false,
+        "location": "東京都渋谷区",
+        "most_recent_tweet_id": "2109267783129387301",
+        "name": "ＮＨＫスペシャル（日）夜９時",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/180664599/1713321824",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1781141245416615936/dU-vD9da_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 235918,
+          "following_count": 25,
+          "like_count": 0,
+          "listed_count": 4344,
+          "media_count": 3423,
+          "tweet_count": 20361
+        },
+        "url": "https://t.co/4Yw9iMS3Sv",
+        "username": "nhk_n_sp",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128395510528847872"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2128395518879642080",
+    "created_at": "2026-12-03T07:46:50.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T08:46:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128395518879642080"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/tRpHqM0Al0",
+          "end": 27,
+          "expanded_url": "https://x.com/_Axer1a/status/2128395518879642080/photo/1",
+          "media_key": "3_2128395510528847872",
+          "start": 4,
+          "url": "https://t.co/tRpHqM0Al0"
+        },
+        {
+          "display_url": "x.com/Fellow_Ashley/…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/Fellow_Ashley/status/2128246670442029228",
+          "start": 28,
+          "url": "https://t.co/llLcWBNia7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128395518879642080",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2128395510528847872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128246670442029228",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "哦牛批 https://t.co/tRpHqM0Al0 https://t.co/llLcWBNia7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2780,
+        "media_key": "3_2128395510528847872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYmUcKqbsAAq6l9.jpg",
+        "width": 1264
+      },
+      {
+        "height": 3143,
+        "media_key": "3_2128246657007734784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYkNDwFb0AAeyvr.jpg",
+        "width": 1834
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128395510528847872"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2128395518879642080",
+        "created_at": "2026-12-03T07:46:50.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T08:46:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128395518879642080"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tRpHqM0Al0",
+              "end": 27,
+              "expanded_url": "https://x.com/_Axer1a/status/2128395518879642080/photo/1",
+              "media_key": "3_2128395510528847872",
+              "start": 4,
+              "url": "https://t.co/tRpHqM0Al0"
+            },
+            {
+              "display_url": "x.com/Fellow_Ashley/…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/Fellow_Ashley/status/2128246670442029228",
+              "start": 28,
+              "url": "https://t.co/llLcWBNia7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128395518879642080",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128395510528847872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128246670442029228",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哦牛批 https://t.co/tRpHqM0Al0 https://t.co/llLcWBNia7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128246657007734784"
+          ]
+        },
+        "author_id": "2045017079665844224",
+        "conversation_id": "2128246670442029228",
+        "created_at": "2026-12-02T21:55:21.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T22:55:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128246670442029228"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/87OLJRRdXG",
+              "end": 53,
+              "expanded_url": "https://x.com/Fellow_Ashley/status/2128246670442029228/photo/1",
+              "media_key": "3_2128246657007734784",
+              "start": 30,
+              "url": "https://t.co/87OLJRRdXG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128246670442029228",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128246657007734784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 256,
+          "like_count": 10,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "孩子们这我真不敢用英文post出来，要不就真的被人人喊打了 https://t.co/87OLJRRdXG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 非健全 💊&🩸&🐦&🍥/药理学习中/病み垢  不卖东西不出售物质 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 44,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2128395518879642080",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2127790021998706756",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1137,
+          "following_count": 2122,
+          "like_count": 104157,
+          "listed_count": 0,
+          "media_count": 483,
+          "tweet_count": 6176
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-17T06:04:26.000Z",
+        "description": "萨文科夫梦女，纯正的革命投机家，啃继承制的尼格霍德，变异的社会自由主义者，旧政学系支持者，泛蓝然pro绿党太阳花，左翼社会革命党，吃牛排的无产阶级\n好宝宝: @bolckAshley",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 91,
+                "start": 79,
+                "username": "bolckAshley"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ashlilith.straw.page",
+                "end": 23,
+                "expanded_url": "https://ashlilith.straw.page",
+                "start": 0,
+                "url": "https://t.co/rNpvyYYsBP"
+              }
+            ]
+          }
+        },
+        "id": "2045017079665844224",
+        "is_identity_verified": false,
+        "location": "Deity Grypherburg, ROU",
+        "most_recent_tweet_id": "2128353633762992525",
+        "name": "Эшли",
+        "pinned_tweet_id": "2127269968194818437",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045017079665844224/1795355880",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124504081901522946/3j8Fr3Kz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 549,
+          "following_count": 872,
+          "like_count": 23126,
+          "listed_count": 3,
+          "media_count": 343,
+          "tweet_count": 6924
+        },
+        "url": "https://t.co/rNpvyYYsBP",
+        "username": "Fellow_Ashley",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

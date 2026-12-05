@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127428871377264640"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2127428882148270272",
+    "created_at": "2026-11-30T15:45:45.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T16:45:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127428882148270272"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/PzAFHsnN5y",
+          "end": 62,
+          "expanded_url": "https://x.com/_Axer1a/status/2127428882148270272/photo/1",
+          "media_key": "3_2127428871377264640",
+          "start": 39,
+          "url": "https://t.co/PzAFHsnN5y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127428882148270272",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127428871377264640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "港版dxm：港铁车站，我记得看到了一些紫色格子砖以及明确是铜锣湾站的车站站台 https://t.co/PzAFHsnN5y"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 985,
+        "media_key": "3_2127428871377264640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYYlSXNaIAAGQp9.jpg",
+        "width": 1263
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127428871377264640"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2127428882148270272",
+        "created_at": "2026-11-30T15:45:45.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T16:45:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127428882148270272"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PzAFHsnN5y",
+              "end": 62,
+              "expanded_url": "https://x.com/_Axer1a/status/2127428882148270272/photo/1",
+              "media_key": "3_2127428871377264640",
+              "start": 39,
+              "url": "https://t.co/PzAFHsnN5y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127428882148270272",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127428871377264640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "港版dxm：港铁车站，我记得看到了一些紫色格子砖以及明确是铜锣湾站的车站站台 https://t.co/PzAFHsnN5y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 💊&🩸/药理学习中  不卖东西不出售物质 hrt2026.1 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 42,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2127428882148270272",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1139,
+          "following_count": 2122,
+          "like_count": 103866,
+          "listed_count": 0,
+          "media_count": 475,
+          "tweet_count": 6122
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

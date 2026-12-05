@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2107167793330491666",
+    "created_at": "2026-10-06T09:04:10.000Z",
+    "display_text_range": [
+      14,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T10:04:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107396487907094968"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2092680299796905984",
+          "start": 0,
+          "username": "xiaozhi_0801"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107396487907094968",
+    "in_reply_to_user_id": "2092680299796905984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107167793330491666",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaozhi_0801 pdd批发的量太大了很难用完\n想要少量多种颜色的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2000,
+        "media_key": "3_2107167769699680256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT4p7BsaAAAslAe.jpg",
+        "width": 2000
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2107167777731829760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT4p7fna4AACWJq.jpg",
+        "width": 2000
+      },
+      {
+        "height": 706,
+        "media_key": "3_2107167783826149376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT4p72Ua0AAvS_v.jpg",
+        "width": 706
+      },
+      {
+        "height": 500,
+        "media_key": "3_2107167788230221824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT4p8GuboAA-0Hf.jpg",
+        "width": 500
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2107167793330491666",
+        "created_at": "2026-10-06T09:04:10.000Z",
+        "display_text_range": [
+          14,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T10:04:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107396487907094968"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2092680299796905984",
+              "start": 0,
+              "username": "xiaozhi_0801"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107396487907094968",
+        "in_reply_to_user_id": "2092680299796905984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107167793330491666",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaozhi_0801 pdd批发的量太大了很难用完\n想要少量多种颜色的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107167769699680256",
+            "3_2107167777731829760",
+            "3_2107167783826149376",
+            "3_2107167788230221824"
+          ]
+        },
+        "author_id": "2092680299796905984",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2107167793330491666",
+        "created_at": "2026-10-05T17:55:25.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T18:55:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107167793330491666"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5nqC97Ff7L",
+              "end": 63,
+              "expanded_url": "https://x.com/xiaozhi_0801/status/2107167793330491666/photo/1",
+              "media_key": "3_2107167769699680256",
+              "start": 40,
+              "url": "https://t.co/5nqC97Ff7L"
+            },
+            {
+              "display_url": "pic.x.com/5nqC97Ff7L",
+              "end": 63,
+              "expanded_url": "https://x.com/xiaozhi_0801/status/2107167793330491666/photo/1",
+              "media_key": "3_2107167777731829760",
+              "start": 40,
+              "url": "https://t.co/5nqC97Ff7L"
+            },
+            {
+              "display_url": "pic.x.com/5nqC97Ff7L",
+              "end": 63,
+              "expanded_url": "https://x.com/xiaozhi_0801/status/2107167793330491666/photo/1",
+              "media_key": "3_2107167783826149376",
+              "start": 40,
+              "url": "https://t.co/5nqC97Ff7L"
+            },
+            {
+              "display_url": "pic.x.com/5nqC97Ff7L",
+              "end": 63,
+              "expanded_url": "https://x.com/xiaozhi_0801/status/2107167793330491666/photo/1",
+              "media_key": "3_2107167788230221824",
+              "start": 40,
+              "url": "https://t.co/5nqC97Ff7L"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107167793330491666",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107167769699680256"
+          },
+          {
+            "media_key": "3_2107167777731829760"
+          },
+          {
+            "media_key": "3_2107167783826149376"
+          },
+          {
+            "media_key": "3_2107167788230221824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 588,
+          "like_count": 9,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "這些膠囊好萌好可愛呀……搞得小滯特別想買藥藥把它們都裝進漂亮膠囊裏吃掉！🐱🐱🐱 https://t.co/5nqC97Ff7L"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 34,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 97,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 74,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2107396487907094968",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1002,
+          "following_count": 2032,
+          "like_count": 92886,
+          "listed_count": 0,
+          "media_count": 455,
+          "tweet_count": 5700
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T18:29:22.000Z",
+        "description": "只是一個善良的人呀。\n互fo互轉請大膽私信…長期開放閑聊模塊\n匿名提問箱https://t.co/eJ9W79m8Ac",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/zhi68399/bit",
+                "end": 59,
+                "expanded_url": "https://ngl.link/zhi68399/bit",
+                "start": 36,
+                "url": "https://t.co/eJ9W79m8Ac"
+              }
+            ]
+          }
+        },
+        "id": "2092680299796905984",
+        "is_identity_verified": false,
+        "location": "距離你2.778km",
+        "most_recent_tweet_id": "2107386628948070818",
+        "name": "滯⁶",
+        "pinned_tweet_id": "2092684925942256007",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2092680299796905984/1787769409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092680953135276032/KdZz1L4l_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 239,
+          "following_count": 129,
+          "like_count": 274,
+          "listed_count": 0,
+          "media_count": 51,
+          "tweet_count": 574
+        },
+        "url": "",
+        "username": "xiaozhi_0801",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

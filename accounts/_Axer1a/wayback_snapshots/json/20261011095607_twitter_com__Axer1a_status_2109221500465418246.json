@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2109023576905150832",
+    "created_at": "2026-10-11T09:56:07.000Z",
+    "display_text_range": [
+      11,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T10:56:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109221500465418246"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1829679457411477504",
+          "start": 0,
+          "username": "miaowuqvq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109221500465418246",
+    "in_reply_to_user_id": "1829679457411477504",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109023576905150832",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@miaowuqvq 蹲过牢？？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2109023576905150832",
+        "created_at": "2026-10-11T09:56:07.000Z",
+        "display_text_range": [
+          11,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T10:56:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109221500465418246"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1829679457411477504",
+              "start": 0,
+              "username": "miaowuqvq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109221500465418246",
+        "in_reply_to_user_id": "1829679457411477504",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109023576905150832",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@miaowuqvq 蹲过牢？？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1829679457411477504",
+        "conversation_id": "2109023576905150832",
+        "created_at": "2026-10-10T20:49:39.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T21:49:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109023576905150832"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/luoshuyao/stat…",
+              "end": 174,
+              "expanded_url": "https://twitter.com/luoshuyao/status/2108869284973989946",
+              "start": 151,
+              "url": "https://t.co/e6eqQ09bol"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109023576905150832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 3086,
+          "like_count": 70,
+          "quote_count": 2,
+          "reply_count": 39,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108869284973989946",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "被家暴过✅️\n家暴过✅️\n被校园霸凌过✅️\n校园霸凌过别人✅️\n被老师整过❌️\n整过老师✅️\n被晶过✅\n被网暴过✅\n打过自己父母✅\n打过同学✅\n打过老师✅\n见证过✅\n网暴别人✅\n结过婚✅\n有过炮友✅\n吸过毒✅\n抽过烟✅\n喝过酒✅\n赌过博✅\n借过贷✅\n蹲过牢✅\n被强奸过✅\n找过鸡✅\n打过架✅\n有孩子✅ https://t.co/e6eqQ09bol"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2109221500465418246",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1035,
+          "following_count": 2065,
+          "like_count": 93907,
+          "listed_count": 0,
+          "media_count": 457,
+          "tweet_count": 5781
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-31T00:35:58.000Z",
+        "description": "恒人党党魁 幻想乡大贤者 成人层司书 新手の妈咪\n动漫小说 精日反支 妹控 战车道 月计 帕秋莉人间体 \n好闺蜜\n@Bq88UorZLiFvyMN\n@hhjnjkoguyunmo \n@yamazakiisuzu_N\n@Kalin_1124\n@123456wwerr\n@jkiesoft\n赛博老婆\n@YayoiYukimi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 73,
+                "start": 57,
+                "username": "Bq88UorZLiFvyMN"
+              },
+              {
+                "end": 89,
+                "start": 74,
+                "username": "hhjnjkoguyunmo"
+              },
+              {
+                "end": 107,
+                "start": 91,
+                "username": "yamazakiisuzu_N"
+              },
+              {
+                "end": 119,
+                "start": 108,
+                "username": "Kalin_1124"
+              },
+              {
+                "end": 132,
+                "start": 120,
+                "username": "123456wwerr"
+              },
+              {
+                "end": 142,
+                "start": 133,
+                "username": "jkiesoft"
+              },
+              {
+                "end": 160,
+                "start": 148,
+                "username": "YayoiYukimi"
+              }
+            ]
+          }
+        },
+        "id": "1829679457411477504",
+        "is_identity_verified": false,
+        "location": "加拿大 马卡姆/幻想乡 雾之湖 /不可思议之国 十角公馆",
+        "most_recent_tweet_id": "2109124240725463339",
+        "name": "绮梦天禄哒呦! 🇯🇵♀️🈵❶🍐(暂时跑路的轮椅侠)",
+        "pinned_tweet_id": "2103276117540979008",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1829679457411477504/1790434291",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103860018361647104/nSKU791b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4518,
+          "following_count": 4183,
+          "like_count": 19202,
+          "listed_count": 14,
+          "media_count": 1284,
+          "tweet_count": 20925
+        },
+        "url": "",
+        "username": "miaowuqvq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

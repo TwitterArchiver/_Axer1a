@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2127740015266652279",
+    "created_at": "2026-12-01T12:22:05.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T13:22:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127740015266652279"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Shipwreckrodne…",
+          "end": 35,
+          "expanded_url": "https://twitter.com/Shipwreckrodney/status/2127730349149200840",
+          "start": 12,
+          "url": "https://t.co/a5IuWL4NYt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127740015266652279",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127730349149200840",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我打舞萌简直是在浪费币 https://t.co/a5IuWL4NYt"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2127740015266652279",
+        "created_at": "2026-12-01T12:22:05.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T13:22:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127740015266652279"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Shipwreckrodne…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/Shipwreckrodney/status/2127730349149200840",
+              "start": 12,
+              "url": "https://t.co/a5IuWL4NYt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127740015266652279",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127730349149200840",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我打舞萌简直是在浪费币 https://t.co/a5IuWL4NYt"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1843311768040542209",
+        "conversation_id": "2127730349149200840",
+        "created_at": "2026-12-01T11:43:41.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T12:43:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127730349149200840"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/narrator01_/st…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/narrator01_/status/2127723082207142096",
+              "start": 12,
+              "url": "https://t.co/EHJwepsItU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127730349149200840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 32,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127723082207142096",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我打舞萌简直是在浪费币 https://t.co/EHJwepsItU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 💊&🩸/药理学习中  不卖东西不出售物质 hrt2026.1 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 42,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2127740015266652279",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1138,
+          "following_count": 2122,
+          "like_count": 103959,
+          "listed_count": 0,
+          "media_count": 477,
+          "tweet_count": 6134
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-07T15:25:58.000Z",
+        "description": "罗德尼的船骸",
+        "id": "1843311768040542209",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127733458235748806",
+        "name": "罗德尼的船骸",
+        "pinned_tweet_id": "1843463985963905084",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2003793356607127552/cn-MZRYg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 679,
+          "following_count": 817,
+          "like_count": 106620,
+          "listed_count": 2,
+          "media_count": 237,
+          "tweet_count": 9449
+        },
+        "url": "",
+        "username": "Shipwreckrodney",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

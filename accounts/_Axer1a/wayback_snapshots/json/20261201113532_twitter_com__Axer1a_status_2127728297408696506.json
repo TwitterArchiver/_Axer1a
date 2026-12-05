@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127728287795515392"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2127728297408696506",
+    "created_at": "2026-12-01T11:35:32.000Z",
+    "display_text_range": [
+      0,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T12:35:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127728297408696506"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "You are invited to a group chat on Telegram. Click to",
+          "display_url": "t.me/+yYRThg6pgghkN…",
+          "end": 23,
+          "expanded_url": "https://t.me/+yYRThg6pgghkNTg1",
+          "images": [
+            {
+              "height": 256,
+              "url": "https://pbs.twimg.com/news_img/2127728298817978368/xN9dSsgY?format=png&name=orig",
+              "width": 256
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2127728298817978368/xN9dSsgY?format=png&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 0,
+          "status": 200,
+          "title": "Join group chat on Telegram",
+          "unwound_url": "https://t.me/+yYRThg6pgghkNTg1",
+          "url": "https://t.co/KWQ3ofxaiD"
+        },
+        {
+          "display_url": "pic.x.com/ig31FGjous",
+          "end": 56,
+          "expanded_url": "https://x.com/_Axer1a/status/2127728297408696506/photo/1",
+          "media_key": "3_2127728287795515392",
+          "start": 33,
+          "url": "https://t.co/ig31FGjous"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127728297408696506",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127728287795515392"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "https://t.co/KWQ3ofxaiD\n小团体群限时开放 https://t.co/ig31FGjous"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1671,
+        "media_key": "3_2127728287795515392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYc1msSaEAAFPD2.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127728287795515392"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2127728297408696506",
+        "created_at": "2026-12-01T11:35:32.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T12:35:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127728297408696506"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "You are invited to a group chat on Telegram. Click to",
+              "display_url": "t.me/+yYRThg6pgghkN…",
+              "end": 23,
+              "expanded_url": "https://t.me/+yYRThg6pgghkNTg1",
+              "images": [
+                {
+                  "height": 256,
+                  "url": "https://pbs.twimg.com/news_img/2127728298817978368/xN9dSsgY?format=png&name=orig",
+                  "width": 256
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127728298817978368/xN9dSsgY?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Join group chat on Telegram",
+              "unwound_url": "https://t.me/+yYRThg6pgghkNTg1",
+              "url": "https://t.co/KWQ3ofxaiD"
+            },
+            {
+              "display_url": "pic.x.com/ig31FGjous",
+              "end": 56,
+              "expanded_url": "https://x.com/_Axer1a/status/2127728297408696506/photo/1",
+              "media_key": "3_2127728287795515392",
+              "start": 33,
+              "url": "https://t.co/ig31FGjous"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127728297408696506",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127728287795515392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/KWQ3ofxaiD\n小团体群限时开放 https://t.co/ig31FGjous"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 💊&🩸/药理学习中  不卖东西不出售物质 hrt2026.1 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 42,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2127728297408696506",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1138,
+          "following_count": 2122,
+          "like_count": 103955,
+          "listed_count": 0,
+          "media_count": 477,
+          "tweet_count": 6133
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

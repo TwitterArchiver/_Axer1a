@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2123106786127618063",
+    "created_at": "2026-11-19T02:28:05.000Z",
+    "display_text_range": [
+      10,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T03:28:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123241876350533643"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1903653228291694592",
+          "start": 0,
+          "username": "uink1125"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123241876350533643",
+    "in_reply_to_user_id": "1903653228291694592",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123106786127618063",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@uink1125 是5-MeO-NAcT，约等于安慰剂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2123106786127618063",
+        "created_at": "2026-11-19T02:28:05.000Z",
+        "display_text_range": [
+          10,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T03:28:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123241876350533643"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1903653228291694592",
+              "start": 0,
+              "username": "uink1125"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123241876350533643",
+        "in_reply_to_user_id": "1903653228291694592",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123106786127618063",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@uink1125 是5-MeO-NAcT，约等于安慰剂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1903653228291694592",
+        "conversation_id": "2123106786127618063",
+        "created_at": "2026-11-18T17:31:17.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:31:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123106786127618063"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123106786127618063",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 317,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "褪黑素都有啥成分？和sns一样吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2123241876350533643",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1122,
+          "following_count": 2105,
+          "like_count": 102493,
+          "listed_count": 0,
+          "media_count": 470,
+          "tweet_count": 6062
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-23T03:41:21.000Z",
+        "description": "jsb♀💟丨oder💊丨wmc丨08丨来自衡水\n你喜欢我＝我喜欢你💓丨坐标江西南昌\n请不要拿我的学历攻击我！\n🐧2181153693丨只加餐券 带自证来\n🩷欢迎扩列互fo丨你可以叫我橘子🍊！\n（只扩成分相同拒顺顺",
+        "id": "1903653228291694592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123142004112814564",
+        "name": "Uink🦭",
+        "pinned_tweet_id": "2121192475792711756",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903653228291694592/1794732044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1944047487939174400/CpIRd1P2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 392,
+          "following_count": 476,
+          "like_count": 3532,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 261
+        },
+        "url": "",
+        "username": "uink1125",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

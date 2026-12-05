@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107272214496382976",
+        "3_2107272214521516032"
+      ],
+      "media_source_tweet_id": [
+        "2107272220175417747",
+        "2107272220175417747"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2107477303223803957",
+    "created_at": "2026-10-06T14:25:18.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T15:25:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107477303223803957"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2096770861017784320",
+          "start": 3,
+          "username": "misui_san"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/xzJ6D66Ht5",
+          "end": 42,
+          "expanded_url": "https://x.com/misui_san/status/2107272220175417747/photo/1",
+          "media_key": "3_2107272214496382976",
+          "start": 19,
+          "url": "https://t.co/xzJ6D66Ht5"
+        },
+        {
+          "display_url": "pic.x.com/xzJ6D66Ht5",
+          "end": 42,
+          "expanded_url": "https://x.com/misui_san/status/2107272220175417747/photo/1",
+          "media_key": "3_2107272214521516032",
+          "start": 19,
+          "url": "https://t.co/xzJ6D66Ht5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107477303223803957",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2107272214496382976"
+      },
+      {
+        "media_key": "3_2107272214521516032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 114
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107272220175417747",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @misui_san: お揃い https://t.co/xzJ6D66Ht5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1413,
+        "media_key": "3_2107272214496382976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT6I6g4bkAAwG8Y.jpg",
+        "width": 1413
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2107272214521516032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT6I6g-bEAAlrAh.jpg",
+        "width": 2000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107272214496382976",
+            "3_2107272214521516032"
+          ],
+          "media_source_tweet_id": [
+            "2107272220175417747",
+            "2107272220175417747"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2107477303223803957",
+        "created_at": "2026-10-06T14:25:18.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T15:25:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107477303223803957"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2096770861017784320",
+              "start": 3,
+              "username": "misui_san"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xzJ6D66Ht5",
+              "end": 42,
+              "expanded_url": "https://x.com/misui_san/status/2107272220175417747/photo/1",
+              "media_key": "3_2107272214496382976",
+              "start": 19,
+              "url": "https://t.co/xzJ6D66Ht5"
+            },
+            {
+              "display_url": "pic.x.com/xzJ6D66Ht5",
+              "end": 42,
+              "expanded_url": "https://x.com/misui_san/status/2107272220175417747/photo/1",
+              "media_key": "3_2107272214521516032",
+              "start": 19,
+              "url": "https://t.co/xzJ6D66Ht5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107477303223803957",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107272214496382976"
+          },
+          {
+            "media_key": "3_2107272214521516032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 114
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107272220175417747",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @misui_san: お揃い https://t.co/xzJ6D66Ht5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107272214496382976",
+            "3_2107272214521516032"
+          ]
+        },
+        "author_id": "2096770861017784320",
+        "conversation_id": "2107272220175417747",
+        "created_at": "2026-10-06T00:50:23.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T01:50:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107272220175417747"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xzJ6D66Ht5",
+              "end": 27,
+              "expanded_url": "https://x.com/misui_san/status/2107272220175417747/photo/1",
+              "media_key": "3_2107272214496382976",
+              "start": 4,
+              "url": "https://t.co/xzJ6D66Ht5"
+            },
+            {
+              "display_url": "pic.x.com/xzJ6D66Ht5",
+              "end": 27,
+              "expanded_url": "https://x.com/misui_san/status/2107272220175417747/photo/1",
+              "media_key": "3_2107272214521516032",
+              "start": 4,
+              "url": "https://t.co/xzJ6D66Ht5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107272220175417747",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2107272214496382976"
+          },
+          {
+            "media_key": "3_2107272214521516032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 86,
+          "impression_count": 20985,
+          "like_count": 1048,
+          "quote_count": 14,
+          "reply_count": 0,
+          "retweet_count": 114
+        },
+        "reply_settings": "everyone",
+        "text": "お揃い https://t.co/xzJ6D66Ht5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 34,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 97,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 74,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2107477303223803957",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1011,
+          "following_count": 2048,
+          "like_count": 93004,
+          "listed_count": 0,
+          "media_count": 456,
+          "tweet_count": 5712
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-07T01:22:25.000Z",
+        "description": "",
+        "id": "2096770861017784320",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107460087145283714",
+        "name": "未遂",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096863974344302592/j5xlWDwx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 88,
+          "following_count": 7,
+          "like_count": 50,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 27
+        },
+        "url": "",
+        "username": "misui_san",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

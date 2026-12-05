@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2113271121915383984",
+    "created_at": "2026-10-22T15:45:44.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T16:45:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113295748599263290"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2059699888640946176",
+          "start": 0,
+          "username": "hugme517"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113295748599263290",
+    "in_reply_to_user_id": "2059699888640946176",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113271121915383984",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hugme517 2221"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1595,
+        "media_key": "3_2113271113526697984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVPY4ZPaYAAaG4-.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2113271121915383984",
+        "created_at": "2026-10-22T15:45:44.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T16:45:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113295748599263290"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2059699888640946176",
+              "start": 0,
+              "username": "hugme517"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113295748599263290",
+        "in_reply_to_user_id": "2059699888640946176",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113271121915383984",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hugme517 2221"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113271113526697984"
+          ]
+        },
+        "author_id": "2059699888640946176",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2113271121915383984",
+        "created_at": "2026-10-22T14:07:52.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T15:07:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113271121915383984"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/l09y044lsv",
+              "end": 44,
+              "expanded_url": "https://x.com/hugme517/status/2113271121915383984/photo/1",
+              "media_key": "3_2113271113526697984",
+              "start": 21,
+              "url": "https://t.co/l09y044lsv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113271121915383984",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113271113526697984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 415,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "2222   夯爆了\n\n有一样的吗😼😼😼 https://t.co/l09y044lsv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2113295748599263290",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1071,
+          "following_count": 2086,
+          "like_count": 96666,
+          "listed_count": 0,
+          "media_count": 459,
+          "tweet_count": 5839
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-27T18:15:54.000Z",
+        "description": "努力向各位学习😺😺🫶🏻诚信交友\n道阻且长，行则将至",
+        "id": "2059699888640946176",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2113295642839916610",
+        "name": "查特猫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059699888640946176/1791733349",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109161581678587904/bNlG446H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2567,
+          "following_count": 2085,
+          "like_count": 667,
+          "listed_count": 2,
+          "media_count": 159,
+          "tweet_count": 4827
+        },
+        "url": "",
+        "username": "hugme517",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2109260336163660233",
+    "created_at": "2026-10-11T12:30:26.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T13:30:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109260336163660233"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/methYLphENdA/s…",
+          "end": 63,
+          "expanded_url": "https://twitter.com/methYLphENdA/status/2109249627631571208",
+          "start": 40,
+          "url": "https://t.co/Vu67EnShJQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109260336163660233",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109249627631571208",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我od只是因为生活太空虚无聊，至少o点还能填充一些，，，除了这些也没什么能做了 https://t.co/Vu67EnShJQ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2109260336163660233",
+        "created_at": "2026-10-11T12:30:26.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T13:30:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109260336163660233"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/methYLphENdA/s…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/methYLphENdA/status/2109249627631571208",
+              "start": 40,
+              "url": "https://t.co/Vu67EnShJQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109260336163660233",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109249627631571208",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我od只是因为生活太空虚无聊，至少o点还能填充一些，，，除了这些也没什么能做了 https://t.co/Vu67EnShJQ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2060786188680884224",
+        "conversation_id": "2109249627631571208",
+        "created_at": "2026-10-11T11:47:53.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T12:47:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109249627631571208"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/d9nmttt/status…",
+              "end": 128,
+              "expanded_url": "https://twitter.com/d9nmttt/status/2109228717159678330",
+              "start": 105,
+              "url": "https://t.co/VBRPubnS69"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109249627631571208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "对，等明白之后再想戒就发现你的生活只剩下od了，你的爱好，消费，消遣，生活习惯不断地被药物挤占，侵蚀；其实在刚o了几次的时候戒是最简单的，但一旦接受了以od作为逃避痛苦，消遣娱乐的工具，就基本上走上了不归路。\n圈子也是同理，想戒o但还在混药圈，就只能是戒了再o，戒了再o，圈子对人潜移默化的影响甚至可能比药物更甚\n我说的可能有点武断，因为是在阿片戒断时想出来的TT"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 30,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109228717159678330",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "对，等明白之后再想戒就发现你的生活只剩下od了，你的爱好，消费，消遣，生活习惯不断地被药物挤占，侵蚀；其实在刚o了几次的时候戒是最简单的，但一旦接受了以od作为逃避痛苦，消遣娱乐的工具，就基本上走上了不归路。 https://t.co/VBRPubnS69"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2109260336163660233",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1034,
+          "following_count": 2065,
+          "like_count": 93946,
+          "listed_count": 0,
+          "media_count": 457,
+          "tweet_count": 5785
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-30T18:17:25.000Z",
+        "description": "",
+        "id": "2060786188680884224",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2109249641456062766",
+        "name": "EAK 巨能充",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2060786188680884224/1781835718",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060788975284219904/3_DL8hOn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 82,
+          "following_count": 297,
+          "like_count": 8833,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 436
+        },
+        "url": "",
+        "username": "methYLphENdA",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

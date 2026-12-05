@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2119438187961671922",
+    "created_at": "2026-11-08T14:33:35.000Z",
+    "display_text_range": [
+      0,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T15:33:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119438187961671922"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Elanaxuyilan/s…",
+          "end": 46,
+          "expanded_url": "https://twitter.com/Elanaxuyilan/status/2118857587513024686",
+          "start": 23,
+          "url": "https://t.co/83JpL3asVZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119438187961671922",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118857587513024686",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这人上一个号不是叫过客吗，味一直挺大早就b了 https://t.co/83JpL3asVZ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2119438187961671922",
+        "created_at": "2026-11-08T14:33:35.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T15:33:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119438187961671922"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Elanaxuyilan/s…",
+              "end": 46,
+              "expanded_url": "https://twitter.com/Elanaxuyilan/status/2118857587513024686",
+              "start": 23,
+              "url": "https://t.co/83JpL3asVZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119438187961671922",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118857587513024686",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这人上一个号不是叫过客吗，味一直挺大早就b了 https://t.co/83JpL3asVZ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1555099124189384704",
+        "conversation_id": "2118857587513024686",
+        "created_at": "2026-11-07T00:06:29.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T01:06:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118857587513024686"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lianyu_officia…",
+              "end": 165,
+              "expanded_url": "https://twitter.com/lianyu_official/status/2118541622766182881",
+              "start": 142,
+              "url": "https://t.co/tOm56IKkYA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118857587513024686",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 55,
+          "impression_count": 26638,
+          "like_count": 584,
+          "quote_count": 4,
+          "reply_count": 19,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118541622766182881",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "鉴定为没在中国读过书，手写数据结构代码，手算2转8转16进制，上机实操给你用dev c++，学个FPGA还要你下盗版软件就老实了。对了，别忘了校园跑，早操和晚自习。\n我还真就在中国读了两年大学，还是双一流就这个水平，喜欢老钟就老实待着，歧视这个鄙视那个，看什么推特，去看青年大学习吧 https://t.co/tOm56IKkYA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2119438187961671922",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1114,
+          "following_count": 2099,
+          "like_count": 99906,
+          "listed_count": 0,
+          "media_count": 463,
+          "tweet_count": 5941
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-04T07:51:53.000Z",
+        "description": "Trans, open-source developer.",
+        "id": "1555099124189384704",
+        "is_identity_verified": false,
+        "location": "Hobart, Tasmania",
+        "most_recent_tweet_id": "2119429763513417822",
+        "name": "Elana Xu",
+        "pinned_tweet_id": "1762795764919755096",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1555099124189384704/1673709217",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1951986321737859072/2hFRDJXL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 438,
+          "following_count": 234,
+          "like_count": 9215,
+          "listed_count": 2,
+          "media_count": 170,
+          "tweet_count": 2454
+        },
+        "url": "",
+        "username": "Elanaxuyilan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2126709648766185700",
+    "created_at": "2026-11-28T16:08:50.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T17:08:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126709912512471269"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1510195720137023499",
+          "start": 0,
+          "username": "dokuhakuCase"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126709912512471269",
+    "in_reply_to_user_id": "1510195720137023499",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126709648766185700",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dokuhakuCase 生日快乐"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126709636489486336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOXJYdbIAAxvoI.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2126709648766185700",
+        "created_at": "2026-11-28T16:08:50.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T17:08:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126709912512471269"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1510195720137023499",
+              "start": 0,
+              "username": "dokuhakuCase"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126709912512471269",
+        "in_reply_to_user_id": "1510195720137023499",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126709648766185700",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dokuhakuCase 生日快乐"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126709636489486336"
+          ]
+        },
+        "author_id": "1510195720137023499",
+        "conversation_id": "2126709648766185700",
+        "created_at": "2026-11-28T16:07:47.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T17:07:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126709648766185700"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/boGckxOyYk",
+              "end": 44,
+              "expanded_url": "https://x.com/dokuhakuCase/status/2126709648766185700/photo/1",
+              "media_key": "3_2126709636489486336",
+              "start": 21,
+              "url": "https://t.co/boGckxOyYk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126709648766185700",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126709636489486336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天是我的19岁生日\n我可以听那句话吗🥺 https://t.co/boGckxOyYk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 💊&🩸/药理学习中  不卖东西不出售物质 hrt2026.1 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 42,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2126709912512471269",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1135,
+          "following_count": 2119,
+          "like_count": 103644,
+          "listed_count": 0,
+          "media_count": 473,
+          "tweet_count": 6119
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-02T10:01:43.000Z",
+        "description": "趣味：CHUNITHM/エンドフィールド/神椿\nシビュラ精霊記が好き。スー推し\n❤️@HaisenMinoki | 日本語垢@4maneAke",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 55,
+                "start": 42,
+                "username": "HaisenMinoki"
+              },
+              {
+                "end": 71,
+                "start": 62,
+                "username": "4maneAke"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/arethusa07",
+                "end": 23,
+                "expanded_url": "https://ngl.link/arethusa07",
+                "start": 0,
+                "url": "https://t.co/tyDMuoShkh"
+              }
+            ]
+          }
+        },
+        "id": "1510195720137023499",
+        "is_identity_verified": false,
+        "location": "シビュラ精霊記",
+        "most_recent_tweet_id": "2126709648766185700",
+        "name": "独白箱",
+        "pinned_tweet_id": "2125274256166809639",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1510195720137023499/1786169447",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126284463009312768/EbIsUOA2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 229,
+          "following_count": 1070,
+          "like_count": 23713,
+          "listed_count": 1,
+          "media_count": 438,
+          "tweet_count": 3983
+        },
+        "url": "https://t.co/tyDMuoShkh",
+        "username": "dokuhakuCase",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

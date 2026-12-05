@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2126329134037274833",
+    "created_at": "2026-11-27T15:38:44.000Z",
+    "display_text_range": [
+      13,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T16:38:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126339951025614863"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "714526440218304512",
+          "start": 0,
+          "username": "servernaya_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126339951025614863",
+    "in_reply_to_user_id": "714526440218304512",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126329134037274833",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@servernaya_ where"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2126329134037274833",
+        "created_at": "2026-11-27T15:38:44.000Z",
+        "display_text_range": [
+          13,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:38:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126339951025614863"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "714526440218304512",
+              "start": 0,
+              "username": "servernaya_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126339951025614863",
+        "in_reply_to_user_id": "714526440218304512",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126329134037274833",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@servernaya_ where"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "714526440218304512",
+        "conversation_id": "2126329134037274833",
+        "created_at": "2026-11-27T14:55:45.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T15:55:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126329134037274833"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126329134037274833",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 20,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "不可置信、在活着的时候买到LSD了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 💊&🩸/药理学习中  不卖东西不出售物质 hrt2026.1 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 42,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2126339951025614863",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1135,
+          "following_count": 2116,
+          "like_count": 103590,
+          "listed_count": 0,
+          "media_count": 473,
+          "tweet_count": 6108
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-03-28T18:55:53.000Z",
+        "description": "⬆️诗人，剑客，哲学家，空气力学的先驱者\n💊改性辣椒素，致幻剂爱好者",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/anna3141",
+                "end": 23,
+                "expanded_url": "https://ngl.link/anna3141",
+                "start": 0,
+                "url": "https://t.co/uwdWt8mqHV"
+              }
+            ]
+          }
+        },
+        "id": "714526440218304512",
+        "is_identity_verified": false,
+        "location": "北京精神卫生所",
+        "most_recent_tweet_id": "2126329229986169146",
+        "name": "Anna Berglund",
+        "pinned_tweet_id": "2085411742293852191",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/714526440218304512/1793056182",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120529277485817856/66GslObB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 290,
+          "following_count": 218,
+          "like_count": 5446,
+          "listed_count": 0,
+          "media_count": 147,
+          "tweet_count": 1221
+        },
+        "url": "https://t.co/uwdWt8mqHV",
+        "username": "servernaya_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

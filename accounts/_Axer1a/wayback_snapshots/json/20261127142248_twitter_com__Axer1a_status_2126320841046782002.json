@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2126320841046782002",
+    "created_at": "2026-11-27T14:22:48.000Z",
+    "display_text_range": [
+      0,
+      119
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T15:22:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126320841046782002"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1400140036499070976",
+          "start": 3,
+          "username": "w4term1nt_00"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126320841046782002",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125845386703389092",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @w4term1nt_00: 然后那群条子就到处在嗑药逼的帖子下面问你药在哪里买的求购 年底了光盯着药蛆冲业绩 最后全家死光了都不知道 还天天私信发pr在哪里买怎么吃你可以教教我吗我刚入od圈 晶哥你看看你身后 家里一个喘气的都没了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2126320841046782002",
+        "created_at": "2026-11-27T14:22:48.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T15:22:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126320841046782002"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1400140036499070976",
+              "start": 3,
+              "username": "w4term1nt_00"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126320841046782002",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125845386703389092",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @w4term1nt_00: 然后那群条子就到处在嗑药逼的帖子下面问你药在哪里买的求购 年底了光盯着药蛆冲业绩 最后全家死光了都不知道 还天天私信发pr在哪里买怎么吃你可以教教我吗我刚入od圈 晶哥你看看你身后 家里一个喘气的都没了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1400140036499070976",
+        "conversation_id": "2125845386703389092",
+        "created_at": "2026-11-26T06:53:31.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T07:53:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125845386703389092"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125845386703389092",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1377,
+          "like_count": 69,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "然后那群条子就到处在嗑药逼的帖子下面问你药在哪里买的求购 年底了光盯着药蛆冲业绩 最后全家死光了都不知道 还天天私信发pr在哪里买怎么吃你可以教教我吗我刚入od圈 晶哥你看看你身后 家里一个喘气的都没了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 💊&🩸/药理学习中  不卖东西不出售物质 hrt2026.1 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 42,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2126320841046782002",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1137,
+          "following_count": 2118,
+          "like_count": 103578,
+          "listed_count": 0,
+          "media_count": 473,
+          "tweet_count": 6107
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-02T17:20:14.000Z",
+        "description": "不要认识我\nsh od\n内人@svdness_418",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 14,
+                "username": "svdness_418"
+              }
+            ]
+          }
+        },
+        "id": "1400140036499070976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126296956981137650",
+        "name": "いやよ-",
+        "pinned_tweet_id": "2123050033734131945",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1400140036499070976/1795009346",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123048110041817088/FB8cJ-ot_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 70,
+          "like_count": 48,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 134
+        },
+        "url": "",
+        "username": "w4term1nt_00",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

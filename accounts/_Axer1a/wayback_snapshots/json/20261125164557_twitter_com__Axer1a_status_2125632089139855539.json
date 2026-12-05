@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125632045569527808",
+        "3_2125632064322150400"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2125632089139855539",
+    "created_at": "2026-11-25T16:45:57.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T17:45:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125632089139855539"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ft4oGIyMcj",
+          "end": 75,
+          "expanded_url": "https://x.com/_Axer1a/status/2125632089139855539/photo/1",
+          "media_key": "3_2125632045569527808",
+          "start": 52,
+          "url": "https://t.co/ft4oGIyMcj"
+        },
+        {
+          "display_url": "pic.x.com/ft4oGIyMcj",
+          "end": 75,
+          "expanded_url": "https://x.com/_Axer1a/status/2125632089139855539/photo/2",
+          "media_key": "3_2125632064322150400",
+          "start": 52,
+          "url": "https://t.co/ft4oGIyMcj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125632089139855539",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125632045569527808"
+      },
+      {
+        "media_key": "3_2125632064322150400"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "打野打到了这个，甚至还是otc连登记都不用，购买健胃消食片的副产物，从配比还是总剂量上都完全是一盒🌽片 https://t.co/ft4oGIyMcj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2304,
+        "media_key": "3_2125632045569527808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_DFVdb0AAjoNM.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2125632064322150400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_DGbUaIAAWwGx.jpg",
+        "width": 2304
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125632045569527808",
+            "3_2125632064322150400"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2125632089139855539",
+        "created_at": "2026-11-25T16:45:57.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T17:45:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125632089139855539"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ft4oGIyMcj",
+              "end": 75,
+              "expanded_url": "https://x.com/_Axer1a/status/2125632089139855539/photo/1",
+              "media_key": "3_2125632045569527808",
+              "start": 52,
+              "url": "https://t.co/ft4oGIyMcj"
+            },
+            {
+              "display_url": "pic.x.com/ft4oGIyMcj",
+              "end": 75,
+              "expanded_url": "https://x.com/_Axer1a/status/2125632089139855539/photo/2",
+              "media_key": "3_2125632064322150400",
+              "start": 52,
+              "url": "https://t.co/ft4oGIyMcj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125632089139855539",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125632045569527808"
+          },
+          {
+            "media_key": "3_2125632064322150400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "打野打到了这个，甚至还是otc连登记都不用，购买健胃消食片的副产物，从配比还是总剂量上都完全是一盒🌽片 https://t.co/ft4oGIyMcj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 💊&🩸/药理学习中  不卖东西不出售物质 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 47,
+                "start": 32,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2125632089139855539",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1128,
+          "following_count": 2114,
+          "like_count": 103407,
+          "listed_count": 0,
+          "media_count": 473,
+          "tweet_count": 6085
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

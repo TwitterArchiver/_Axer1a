@@ -1,0 +1,333 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109863361123123200"
+      ],
+      "media_source_tweet_id": [
+        "2109863367037047155"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2109902214278070652",
+    "created_at": "2026-10-13T07:01:02.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T08:01:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109902214278070652"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1850479073438597120",
+          "start": 3,
+          "username": "Johndophoenix"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/wQ0AXC6t9a",
+          "end": 66,
+          "expanded_url": "https://x.com/Johndophoenix/status/2109863367037047155/photo/1",
+          "media_key": "3_2109863361123123200",
+          "start": 43,
+          "url": "https://t.co/wQ0AXC6t9a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109902214278070652",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2109863361123123200"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 229
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109863367037047155",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Johndophoenix: いいですよね、フラクタルみてぇな真っ直ぐ家系図 https://t.co/wQ0AXC6t9a"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2800,
+        "media_key": "3_2109863361123123200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUe9jGRbAAA7vwN.jpg",
+        "width": 2100
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109863361123123200"
+          ],
+          "media_source_tweet_id": [
+            "2109863367037047155"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2109902214278070652",
+        "created_at": "2026-10-13T07:01:02.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T08:01:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109902214278070652"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1850479073438597120",
+              "start": 3,
+              "username": "Johndophoenix"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wQ0AXC6t9a",
+              "end": 66,
+              "expanded_url": "https://x.com/Johndophoenix/status/2109863367037047155/photo/1",
+              "media_key": "3_2109863361123123200",
+              "start": 43,
+              "url": "https://t.co/wQ0AXC6t9a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109902214278070652",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109863361123123200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 229
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109863367037047155",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Johndophoenix: いいですよね、フラクタルみてぇな真っ直ぐ家系図 https://t.co/wQ0AXC6t9a"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109863361123123200"
+          ]
+        },
+        "author_id": "1850479073438597120",
+        "conversation_id": "2109863367037047155",
+        "created_at": "2026-10-13T04:26:40.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T05:26:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109863367037047155"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wQ0AXC6t9a",
+              "end": 47,
+              "expanded_url": "https://x.com/Johndophoenix/status/2109863367037047155/photo/1",
+              "media_key": "3_2109863361123123200",
+              "start": 24,
+              "url": "https://t.co/wQ0AXC6t9a"
+            },
+            {
+              "display_url": "x.com/kasimarc66/sta…",
+              "end": 71,
+              "expanded_url": "https://twitter.com/kasimarc66/status/2109859303612145840",
+              "start": 48,
+              "url": "https://t.co/DdGcS6G7oq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109863367037047155",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109863361123123200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 263,
+          "impression_count": 164676,
+          "like_count": 2298,
+          "quote_count": 53,
+          "reply_count": 23,
+          "retweet_count": 231
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109859303612145840",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "いいですよね、フラクタルみてぇな真っ直ぐ家系図 https://t.co/wQ0AXC6t9a https://t.co/DdGcS6G7oq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2109902214278070652",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1044,
+          "following_count": 2067,
+          "like_count": 94263,
+          "listed_count": 0,
+          "media_count": 457,
+          "tweet_count": 5795
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-27T10:06:17.000Z",
+        "description": "中高一貫！絆ブレード",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/77369837",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/77369837",
+                "start": 0,
+                "url": "https://t.co/RNEizaydPt"
+              }
+            ]
+          }
+        },
+        "id": "1850479073438597120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109894566820433999",
+        "name": "ジョン導",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1850479073438597120/1771688218",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2021544695583924224/QOXHYlJg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3656,
+          "following_count": 612,
+          "like_count": 13789,
+          "listed_count": 21,
+          "media_count": 427,
+          "tweet_count": 15656
+        },
+        "url": "https://t.co/RNEizaydPt",
+        "username": "Johndophoenix",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

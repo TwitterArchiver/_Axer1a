@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2125231159210885438",
+    "created_at": "2026-11-24T14:12:47.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T15:12:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125231159210885438"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/RealAspergers/…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/RealAspergers/status/2125148215523918223",
+          "start": 5,
+          "url": "https://t.co/tRB6ChAH8q"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125231159210885438",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125148215523918223",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "普瑞巴林 https://t.co/tRB6ChAH8q"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1053,
+        "media_key": "3_2125147695254036480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX4Kkb7bYAAZoQk.jpg",
+        "width": 1826
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2125231159210885438",
+        "created_at": "2026-11-24T14:12:47.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T15:12:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125231159210885438"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/RealAspergers/…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/RealAspergers/status/2125148215523918223",
+              "start": 5,
+              "url": "https://t.co/tRB6ChAH8q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125231159210885438",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125148215523918223",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "普瑞巴林 https://t.co/tRB6ChAH8q"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125147695254036480"
+          ]
+        },
+        "author_id": "1186541617571753984",
+        "conversation_id": "2125148215523918223",
+        "created_at": "2026-11-24T08:43:12.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T09:43:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125148215523918223"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JvhJsN1Nvv",
+              "end": 59,
+              "expanded_url": "https://x.com/RealAspergers/status/2125148215523918223/photo/1",
+              "media_key": "3_2125147695254036480",
+              "start": 36,
+              "url": "https://t.co/JvhJsN1Nvv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125148215523918223",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2125147695254036480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 330,
+          "impression_count": 269164,
+          "like_count": 5510,
+          "quote_count": 83,
+          "reply_count": 38,
+          "retweet_count": 331
+        },
+        "reply_settings": "everyone",
+        "text": "なんでADHDの薬はぎょうさんあるのに、ASDの薬は一個もあらへんの？ https://t.co/JvhJsN1Nvv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2125231159210885438",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1127,
+          "following_count": 2111,
+          "like_count": 103285,
+          "listed_count": 0,
+          "media_count": 471,
+          "tweet_count": 6078
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-10-22T07:18:04.000Z",
+        "description": "発達障害について「当事者視点」で言語化していくアカウント | 当事者の自己理解や問題解決に役立つ情報を発信 | 気になった方はフォローをお願いします | 同志社大哲学科→ 発達障害診断(ASD・ADHD）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "note.com/genuine_asperg…",
+                "end": 23,
+                "expanded_url": "https://note.com/genuine_asperger",
+                "start": 0,
+                "url": "https://t.co/Ne3lttzeOY"
+              }
+            ]
+          }
+        },
+        "id": "1186541617571753984",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2125220807035257169",
+        "name": "アスペビト",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1186541617571753984/1789469802",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1523331553572524032/qmm_SBis_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35392,
+          "following_count": 271,
+          "like_count": 9366,
+          "listed_count": 198,
+          "media_count": 523,
+          "tweet_count": 13364
+        },
+        "url": "https://t.co/Ne3lttzeOY",
+        "username": "RealAspergers",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

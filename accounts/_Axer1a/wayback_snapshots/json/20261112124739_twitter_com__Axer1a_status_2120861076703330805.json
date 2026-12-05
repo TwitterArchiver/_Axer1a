@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2120524679077380303",
+    "created_at": "2026-11-12T12:47:39.000Z",
+    "display_text_range": [
+      15,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T13:47:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120861076703330805"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2068226619920277504",
+          "start": 0,
+          "username": "Strawberry5an"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120861076703330805",
+    "in_reply_to_user_id": "2068226619920277504",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120524679077380303",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Strawberry5an 何不食肉糜？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2120524679077380303",
+        "created_at": "2026-11-12T12:47:39.000Z",
+        "display_text_range": [
+          15,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T13:47:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120861076703330805"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2068226619920277504",
+              "start": 0,
+              "username": "Strawberry5an"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120861076703330805",
+        "in_reply_to_user_id": "2068226619920277504",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120524679077380303",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Strawberry5an 何不食肉糜？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068226619920277504",
+        "conversation_id": "2120524679077380303",
+        "created_at": "2026-11-11T14:30:55.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T15:30:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120524679077380303"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120524679077380303",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 525,
+          "impression_count": 90417,
+          "like_count": 2917,
+          "quote_count": 39,
+          "reply_count": 117,
+          "retweet_count": 305
+        },
+        "reply_settings": "everyone",
+        "text": "你们到底什么时候能明白 缺爱首要应该去看心理咨询 其二去充盈自己的精神内核 多读点书 看点纪录片 实在不行找点兴趣爱好做一做 而不是在一个社交平台随便找一个陌生人寻求慰藉 这很奇怪知道吗 越聊只会让你越空虚麻木"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2120861076703330805",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1119,
+          "following_count": 2101,
+          "like_count": 101007,
+          "listed_count": 0,
+          "media_count": 468,
+          "tweet_count": 5982
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T06:58:26.000Z",
+        "description": "声控 不聊（大扔子腹肌极品青年音除外）\n拒sm拒4i拒贱狗拒龟男\n不卡不约不加联系方式\n发一点朋友圈不敢发的顺便见识一下物种多样性",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/strawberry5an/…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/strawberry5an/pt",
+                "start": 0,
+                "url": "https://t.co/nNnmIf2f4c"
+              }
+            ]
+          }
+        },
+        "id": "2068226619920277504",
+        "is_identity_verified": false,
+        "location": "你心里",
+        "most_recent_tweet_id": "2120853142023905301",
+        "name": "樱",
+        "pinned_tweet_id": "2118928928102650155",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068226619920277504/1794153674",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118920331444596736/s7SJ1VRs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 455,
+          "following_count": 37,
+          "like_count": 152,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 136
+        },
+        "url": "https://t.co/nNnmIf2f4c",
+        "username": "Strawberry5an",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

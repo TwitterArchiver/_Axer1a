@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114635470097481728"
+      ],
+      "media_source_tweet_id": [
+        "2114635476066001255"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2114727822203945359",
+    "created_at": "2026-10-26T14:36:17.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T15:36:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114727822203945359"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 24,
+          "start": 15,
+          "tag": "まのさば二次創作"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1825172193468416001",
+          "start": 3,
+          "username": "light0185"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/S6krQCbQ2f",
+          "end": 53,
+          "expanded_url": "https://x.com/light0185/status/2114635476066001255/photo/1",
+          "media_key": "3_2114635470097481728",
+          "start": 30,
+          "url": "https://t.co/S6krQCbQ2f"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114727822203945359",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2114635470097481728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 225
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114635476066001255",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @light0185: #まのさば二次創作\n狸寝入り https://t.co/S6krQCbQ2f"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114635470097481728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVixwZiaAAA9l8f.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114635470097481728"
+          ],
+          "media_source_tweet_id": [
+            "2114635476066001255"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2114727822203945359",
+        "created_at": "2026-10-26T14:36:17.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T15:36:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114727822203945359"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 24,
+              "start": 15,
+              "tag": "まのさば二次創作"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1825172193468416001",
+              "start": 3,
+              "username": "light0185"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/S6krQCbQ2f",
+              "end": 53,
+              "expanded_url": "https://x.com/light0185/status/2114635476066001255/photo/1",
+              "media_key": "3_2114635470097481728",
+              "start": 30,
+              "url": "https://t.co/S6krQCbQ2f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114727822203945359",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114635470097481728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 225
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114635476066001255",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @light0185: #まのさば二次創作\n狸寝入り https://t.co/S6krQCbQ2f"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114635470097481728"
+          ]
+        },
+        "author_id": "1825172193468416001",
+        "conversation_id": "2114635476066001255",
+        "created_at": "2026-10-26T08:29:20.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T09:29:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114635476066001255"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 9,
+              "start": 0,
+              "tag": "まのさば二次創作"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/S6krQCbQ2f",
+              "end": 38,
+              "expanded_url": "https://x.com/light0185/status/2114635476066001255/photo/1",
+              "media_key": "3_2114635470097481728",
+              "start": 15,
+              "url": "https://t.co/S6krQCbQ2f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114635476066001255",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114635470097481728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 170,
+          "impression_count": 9792,
+          "like_count": 1608,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 225
+        },
+        "reply_settings": "everyone",
+        "text": "#まのさば二次創作\n狸寝入り https://t.co/S6krQCbQ2f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2114727822203945359",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1077,
+          "following_count": 2093,
+          "like_count": 97547,
+          "listed_count": 0,
+          "media_count": 460,
+          "tweet_count": 5864
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-18T14:06:00.000Z",
+        "description": "2025년 9월 1일부터 이세계인이 된 군바리입니다\n\npixiv: https://t.co/8Zgp9BpMm7",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/62463223",
+                "end": 60,
+                "expanded_url": "https://www.pixiv.net/users/62463223",
+                "start": 37,
+                "url": "https://t.co/8Zgp9BpMm7"
+              }
+            ]
+          }
+        },
+        "id": "1825172193468416001",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114677724031627629",
+        "name": "TolLight",
+        "pinned_tweet_id": "1962080306468675829",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1825172193468416001/1783744701",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1837887522195800064/QZwRf7cF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1393,
+          "following_count": 463,
+          "like_count": 5899,
+          "listed_count": 10,
+          "media_count": 149,
+          "tweet_count": 1694
+        },
+        "url": "",
+        "username": "light0185",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

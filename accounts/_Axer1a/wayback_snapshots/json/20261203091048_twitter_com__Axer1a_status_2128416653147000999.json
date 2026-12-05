@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2128416653147000999",
+    "created_at": "2026-12-03T09:10:48.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T10:10:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128416653147000999"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mt5all/status/…",
+          "end": 45,
+          "expanded_url": "https://twitter.com/mt5all/status/2128406997368557898",
+          "start": 22,
+          "url": "https://t.co/CgQYKjdbAO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128416653147000999",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128406997368557898",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "见手青谵妄剂你就吃去吧真当人人都认识裸盖菇 https://t.co/CgQYKjdbAO"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2128416653147000999",
+        "created_at": "2026-12-03T09:10:48.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T10:10:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128416653147000999"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mt5all/status/…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/mt5all/status/2128406997368557898",
+              "start": 22,
+              "url": "https://t.co/CgQYKjdbAO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128416653147000999",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128406997368557898",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "见手青谵妄剂你就吃去吧真当人人都认识裸盖菇 https://t.co/CgQYKjdbAO"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1643591360921088000",
+        "conversation_id": "2128406997368557898",
+        "created_at": "2026-12-03T08:32:26.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T09:32:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128406997368557898"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128406997368557898",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 382,
+          "like_count": 4,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有些人最精了\n\n想体验吸毒的感觉，但是又不敢吸毒\n\n他就跑到云南去吃蘑菇，味道鲜美不说\n\n吃完了还会有幻觉，各种飞天遁地\n\n其实云南吃蘑菇中毒的都是故意不煮熟的\n\n不然怎么会年年都有人中毒"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 非健全 💊&🩸&🐦&🍥/药理学习中/病み垢  不卖东西不出售物质 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 44,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2128416653147000999",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2127790021998706756",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1137,
+          "following_count": 2122,
+          "like_count": 104165,
+          "listed_count": 0,
+          "media_count": 484,
+          "tweet_count": 6181
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-05T12:29:35.000Z",
+        "description": "纯瘾大！",
+        "id": "1643591360921088000",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2128416445302554674",
+        "name": "总有呆毛想害朕",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111020001314717696/I5AxnVv2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9433,
+          "following_count": 7442,
+          "like_count": 80658,
+          "listed_count": 4,
+          "media_count": 72,
+          "tweet_count": 63137
+        },
+        "url": "",
+        "username": "mt5all",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

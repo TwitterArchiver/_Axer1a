@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2110892964495196479",
+    "created_at": "2026-10-16T00:37:55.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T01:37:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110892964495196479"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2064420860421922816",
+          "start": 3,
+          "username": "JiangsuOD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110892964495196479",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 29
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110785609921130833",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @JiangsuOD: 300Fo 抽奖\n第一名 6.6Usdt 和  PR10g 或者 Ally50mg（一名）\n第二名 5U 和 PR 10g 或者 Ally50mg（两名）\n第三名 5U 或者 PR 10g 或者 Ally50mg\n邮费 1.5u（三名）\nU 请准备…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2110892964495196479",
+        "created_at": "2026-10-16T00:37:55.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T01:37:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110892964495196479"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2064420860421922816",
+              "start": 3,
+              "username": "JiangsuOD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110892964495196479",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110785609921130833",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @JiangsuOD: 300Fo 抽奖\n第一名 6.6Usdt 和  PR10g 或者 Ally50mg（一名）\n第二名 5U 和 PR 10g 或者 Ally50mg（两名）\n第三名 5U 或者 PR 10g 或者 Ally50mg\n邮费 1.5u（三名）\nU 请准备…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2064420860421922816",
+        "conversation_id": "2110785609921130833",
+        "created_at": "2026-10-15T17:31:20.000Z",
+        "display_text_range": [
+          0,
+          170
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T18:31:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110785609921130833"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110785609921130833",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 415,
+          "like_count": 33,
+          "quote_count": 0,
+          "reply_count": 27,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "300Fo 抽奖\n第一名 6.6Usdt 和  PR10g 或者 Ally50mg（一名）\n第二名 5U 和 PR 10g 或者 Ally50mg（两名）\n第三名 5U 或者 PR 10g 或者 Ally50mg\n邮费 1.5u（三名）\nU 请准备好 OKPAY 或者 OKX 使用这两内部转账\n10.25 开奖\n转发关注评论点赞 缺一不可"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2110892964495196479",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1048,
+          "following_count": 2070,
+          "like_count": 94919,
+          "listed_count": 0,
+          "media_count": 457,
+          "tweet_count": 5803
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-09T18:55:53.000Z",
+        "description": "小麦是小麦（1161/pr/酸奶葡萄/iso/Allyl）\n欢迎来小窝玩 https://t.co/nVg3tD3Rzm",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/JiangsuXCMG",
+                "end": 60,
+                "expanded_url": "https://t.me/JiangsuXCMG",
+                "start": 37,
+                "url": "https://t.co/nVg3tD3Rzm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/odjiangsu",
+                "end": 23,
+                "expanded_url": "http://t.me/odjiangsu",
+                "start": 0,
+                "url": "https://t.co/xGyg7R9GoU"
+              }
+            ]
+          }
+        },
+        "id": "2064420860421922816",
+        "is_identity_verified": false,
+        "location": "云龙湖巨人观浮尸",
+        "most_recent_tweet_id": "2110785609921130833",
+        "name": "小麦（pr/1161/iso/allyl/酸奶葡萄在售）",
+        "pinned_tweet_id": "2103383680114950285",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2064420860421922816/1782828583",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2064434295473831936/-S3RujVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 345,
+          "following_count": 111,
+          "like_count": 486,
+          "listed_count": 0,
+          "media_count": 32,
+          "tweet_count": 91
+        },
+        "url": "https://t.co/xGyg7R9GoU",
+        "username": "JiangsuOD",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

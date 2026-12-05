@@ -1,0 +1,572 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2121222707865931974",
+    "created_at": "2026-11-13T13:58:05.000Z",
+    "display_text_range": [
+      27,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T14:58:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121241191689642077"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1747018449312677888",
+          "start": 0,
+          "username": "BitcoinAlphaX"
+        },
+        {
+          "end": 26,
+          "id": "2032832046842667008",
+          "start": 15,
+          "username": "nexocooker"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121241191689642077",
+    "in_reply_to_user_id": "1747018449312677888",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121222707865931974",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BitcoinAlphaX @nexocooker DONE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1169,
+        "media_key": "3_2121222700177735680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAYzp2WwAAAgqO.jpg",
+        "width": 1266
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2121222707865931974",
+        "created_at": "2026-11-13T13:58:05.000Z",
+        "display_text_range": [
+          27,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:58:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121241191689642077"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1747018449312677888",
+              "start": 0,
+              "username": "BitcoinAlphaX"
+            },
+            {
+              "end": 26,
+              "id": "2032832046842667008",
+              "start": 15,
+              "username": "nexocooker"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121241191689642077",
+        "in_reply_to_user_id": "1747018449312677888",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121222707865931974",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BitcoinAlphaX @nexocooker DONE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121222700177735680"
+          ]
+        },
+        "author_id": "1747018449312677888",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Bitcoin Cryptocurrency",
+              "id": "1007360414114435072",
+              "name": "Bitcoin cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "913142676819648512",
+              "name": "Cryptocurrencies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "913142676819648512",
+              "name": "Cryptocurrencies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Bitcoin Cryptocurrency",
+              "id": "1007360414114435072",
+              "name": "Bitcoin cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1484181943616884743",
+              "name": "Cryptocoins"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491481998862348291",
+              "name": "Digital asset industry"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "1492162686204854274",
+              "name": "Digital assets & cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "For cryptocurrency entities",
+              "id": "174",
+              "name": "Digital Assets & Crypto"
+            },
+            "entity": {
+              "description": "Bitcoin Cryptocurrency",
+              "id": "1007360414114435072",
+              "name": "Bitcoin cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10024011738",
+              "name": "Apple - iPhone"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          }
+        ],
+        "conversation_id": "2121222707865931974",
+        "created_at": "2026-11-13T12:44:38.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:44:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121222707865931974"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 92,
+              "id": "2032832046842667008",
+              "start": 81,
+              "username": "nexocooker"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pBfTRVvA61",
+              "end": 152,
+              "expanded_url": "https://x.com/BitcoinAlphaX/status/2121222707865931974/photo/1",
+              "media_key": "3_2121222700177735680",
+              "start": 129,
+              "url": "https://t.co/pBfTRVvA61"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121222707865931974",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121222700177735680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 4103,
+          "like_count": 51,
+          "quote_count": 0,
+          "reply_count": 64,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "Bitcoin Alpha 团队将向 5 位幸运粉丝送出 5 台 iPhone Duo！🎁 \n\n无需任何复杂条件，只需点赞本帖，在评论区留言“DONE”，并关注 @nexocooker 即可参与。 \n\n获奖名单将于明天凌晨 12:00 公布。祝大家好运！🧧 https://t.co/pBfTRVvA61"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2121241191689642077",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1122,
+          "following_count": 2106,
+          "like_count": 101306,
+          "listed_count": 0,
+          "media_count": 469,
+          "tweet_count": 6004
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-15T22:10:41.000Z",
+        "description": "比特币交易员 | 加密市场分析师\n全球华语加密社区\n市场趋势 | 行情分析 | 加密资讯\n商务合作请私信",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/BitcoinAlphaX",
+                "end": 23,
+                "expanded_url": "https://t.me/BitcoinAlphaX",
+                "start": 0,
+                "url": "https://t.co/x3wuY8GrfI"
+              }
+            ]
+          }
+        },
+        "id": "1747018449312677888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121222707865931974",
+        "name": "Bitcoin AlphaX",
+        "pinned_tweet_id": "2113651370154737688",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1747018449312677888/1792780338",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113619626353467392/DAg9Sg44_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 114898,
+          "following_count": 14,
+          "like_count": 983,
+          "listed_count": 38,
+          "media_count": 405,
+          "tweet_count": 1175
+        },
+        "url": "https://t.co/x3wuY8GrfI",
+        "username": "BitcoinAlphaX",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-14T15:01:35.000Z",
+        "description": "Memecoin expert | Crypto trader and alpha caller | Helping my followers get rich for free",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/nexoalpha",
+                "end": 23,
+                "expanded_url": "https://t.me/nexoalpha",
+                "start": 0,
+                "url": "https://t.co/FH1vicS9ws"
+              }
+            ]
+          }
+        },
+        "id": "2032832046842667008",
+        "is_identity_verified": false,
+        "location": "My channel 👉",
+        "most_recent_tweet_id": "2121236431343645023",
+        "name": "nexo",
+        "pinned_tweet_id": "2080811275290861821",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032832046842667008/1781448410",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073063324841889792/Iq6MhxLG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65960,
+          "following_count": 841,
+          "like_count": 19852,
+          "listed_count": 111,
+          "media_count": 827,
+          "tweet_count": 6201
+        },
+        "url": "https://t.co/FH1vicS9ws",
+        "username": "nexocooker",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

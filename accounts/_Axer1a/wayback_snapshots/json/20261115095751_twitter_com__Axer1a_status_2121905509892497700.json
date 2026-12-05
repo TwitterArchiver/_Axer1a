@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2120871569568530845",
+    "created_at": "2026-11-15T09:57:51.000Z",
+    "display_text_range": [
+      14,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T10:57:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121905509892497700"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "4313176880",
+          "start": 0,
+          "username": "Hoshino_fuji"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121905509892497700",
+    "in_reply_to_user_id": "4313176880",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120871569568530845",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hoshino_fuji 有没有vico的合集忘了这是什么瓜了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2120871569568530845",
+        "created_at": "2026-11-15T09:57:51.000Z",
+        "display_text_range": [
+          14,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T10:57:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121905509892497700"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "4313176880",
+              "start": 0,
+              "username": "Hoshino_fuji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121905509892497700",
+        "in_reply_to_user_id": "4313176880",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120871569568530845",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hoshino_fuji 有没有vico的合集忘了这是什么瓜了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4313176880",
+        "conversation_id": "2120871569568530845",
+        "created_at": "2026-11-12T13:29:20.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T14:29:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120871569568530845"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120871569568530845",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "说实话，最近一年我都不可能有线下和推友见面的想法了\n\n大家还记得Vico嘛？现在她已经注销了，之前我和她关系很好（大概去年11月份那段时间），我们有相似的人生经历、性格十分相近，因此话题很多，也经常打电话相互倾诉\n\n我爱人的态度？那时我抑郁症很严重，她巴不得多个人和我聊天，让我放下那些奇怪的念头\n\n那时我还在打工赚钱，我说，等我攒够钱就去日本看看，回国后给你带上礼物，她说等我，但于此同时她也在不断换新欢，毕竟我和她只是朋友，她的私生活我不能关注太多，这是我的底线\n\n后来忙于赚钱，就渐渐很少交流了，但是承诺我还记得\n\n2026.6.12，我回国后开始自驾国内游，和父亲一起，当时我先去的西安，找的萨尼（现已注销），我和他一直政治立场不一致，他也经常在推特上批评我，但是见面后一起喝茶，一起品尝西安美食，玩的很开心，我想这才是真正的朋友该有的样子，不被所谓政治立场困住圈子\n\n后来大家也知道，他被警察盘查了（尽管他不是反对中国体制的人），但是他还要忙于学业，于是注销了推特，回归现实生活，这是我失去的第一个朋友\n\n离开西安后临时受一位推友邀请，去了洛阳，但是在一次针对我的风波中，他把我拉黑了，这是我第二个失去的\n\n回到正题，至于vico？\n\n当时我按照约定，去了合肥找她，结果她告诉我，她被家庭软禁了，不允许和陌生网友见面，当时我几乎要放弃了，差点无法履行约定，最终还是找到了机会，见面2分钟，那时我以为她被软禁，是因为家庭思想守旧，给她戒网瘾，她说她做了逃脱家庭的计划，八月份就能逃出去了，独立大方的生活\n\n我鼓励她，一起加油，对抗这残酷的命运。她说，看了我的经历，很感动，她一直在把我当作榜样\n\n2026.7.28，有人传出消息，她紫砂了，听闻此事，我那晚哭了很久很久，哭着哭着就睡着了\n\n为什么要把我的朋友一个个都送走，命运为何要这样捉弄我......\n\n后来根据伙伴的消息，她是假死，想通过这种方法躲债，她骗了很多人的钱\n\n我自然很欣慰，她还活着；但是我的心彻底封冻了，她没把我当作朋友说出真相\n\n我那廉价的圣母心把自己伤的很深\n\n这三个人，都是在线下确定为朋友后，很快因为某种原因离开我的\n\n因此我减少和推友线下见面，不想再多朋友，因为不想失去"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 3469,
+          "like_count": 100,
+          "quote_count": 3,
+          "reply_count": 21,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "说实话，最近一年我都不可能有线下和推友见面的想法了\n\n大家还记得Vico嘛？现在她已经注销了，之前我和她关系很好（大概去年11月份那段时间），我们有相似的人生经历、性格十分相近，因此话题很多，也经常打电话相互倾诉"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2121905509892497700",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1127,
+          "following_count": 2110,
+          "like_count": 101552,
+          "listed_count": 0,
+          "media_count": 469,
+          "tweet_count": 6016
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2015-11-21T15:14:23.000Z",
+        "description": "| 星穹阑珊，草野风动，斯人舞萤，其名为藤｜叫我小藤就行｜My beloved @nationalpurevf4｜Luv NASA｜🌍地球人 | love the world🇺🇳｜正在学习的语言：🇯🇵🇬🇧🇩🇪｜外语账号：@xiaoteng___ | 只想要你听到我 |",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 40,
+                "username": "nationalpurevf4"
+              },
+              {
+                "end": 122,
+                "start": 110,
+                "username": "xiaoteng___"
+              }
+            ]
+          }
+        },
+        "id": "4313176880",
+        "is_identity_verified": false,
+        "location": "真理子怀里",
+        "most_recent_tweet_id": "2121841493824745506",
+        "name": "星野ふじ",
+        "pinned_tweet_id": "2092544341155979326",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4313176880/1787735483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092628974954504192/4swLS2sK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6226,
+          "following_count": 1336,
+          "like_count": 4510,
+          "listed_count": 7,
+          "media_count": 765,
+          "tweet_count": 2791
+        },
+        "url": "",
+        "username": "Hoshino_fuji",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

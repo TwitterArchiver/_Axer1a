@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2126291956842340803",
+    "created_at": "2026-11-28T12:22:32.000Z",
+    "display_text_range": [
+      14,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T13:22:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126652963468841184"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1732817691499765761",
+          "start": 0,
+          "username": "flos_anemone"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126652963468841184",
+    "in_reply_to_user_id": "1732817691499765761",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126443527857135972",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@flos_anemone 吃了心脏难受"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2126291956842340803",
+        "created_at": "2026-11-28T12:22:32.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T13:22:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126652963468841184"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1732817691499765761",
+              "start": 0,
+              "username": "flos_anemone"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126652963468841184",
+        "in_reply_to_user_id": "1732817691499765761",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126443527857135972",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@flos_anemone 吃了心脏难受"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732817691499765761",
+        "conversation_id": "2126291956842340803",
+        "created_at": "2026-11-27T22:30:19.000Z",
+        "display_text_range": [
+          9,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T23:30:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126443527857135972"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1494669485214633984",
+              "start": 0,
+              "username": "_Axer1a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126443527857135972",
+        "in_reply_to_user_id": "1494669485214633984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 37,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126364721641390129",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_Axer1a allyl怎么样呀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 💊&🩸/药理学习中  不卖东西不出售物质 hrt2026.1 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 42,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2126652963468841184",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1136,
+          "following_count": 2119,
+          "like_count": 103627,
+          "listed_count": 0,
+          "media_count": 473,
+          "tweet_count": 6114
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T17:41:53.000Z",
+        "description": "Buy me a (endless) dream.\nMtX | 中抑中焦 | 精神稳定 | 💊 | 少量🔪\n正在努力戒，遵处方治疗中～！\n最喜欢的妈妈@flower80275\n友一切！欢迎来找我玩喵",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 87,
+                "start": 75,
+                "username": "flower80275"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/anemone26745",
+                "end": 23,
+                "expanded_url": "http://ngl.link/anemone26745",
+                "start": 0,
+                "url": "https://t.co/anRN6XA3I2"
+              }
+            ]
+          }
+        },
+        "id": "1732817691499765761",
+        "is_identity_verified": false,
+        "location": "夢",
+        "most_recent_tweet_id": "2126640794471964747",
+        "name": "Anemone💐",
+        "pinned_tweet_id": "2122583425316196814",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732817691499765761/1777228422",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2048470587430096896/4rhT8x0d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137,
+          "following_count": 294,
+          "like_count": 1915,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 580
+        },
+        "url": "https://t.co/anRN6XA3I2",
+        "username": "flos_anemone",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

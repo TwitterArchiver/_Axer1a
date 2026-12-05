@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2126302937874096634",
+    "created_at": "2026-11-27T13:11:39.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T14:11:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126302937874096634"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/noahatwhere/st…",
+          "end": 61,
+          "expanded_url": "https://twitter.com/noahatwhere/status/2126247045988225240",
+          "start": 38,
+          "url": "https://t.co/YyAkhoRxpU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126302937874096634",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126247045988225240",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "理性上目前证据指向p!=np，感性上还是希望p=np世界赶紧乱一乱吧毁灭吧 https://t.co/YyAkhoRxpU"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2126302937874096634",
+        "created_at": "2026-11-27T13:11:39.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T14:11:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126302937874096634"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/noahatwhere/st…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/noahatwhere/status/2126247045988225240",
+              "start": 38,
+              "url": "https://t.co/YyAkhoRxpU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126302937874096634",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126247045988225240",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "理性上目前证据指向p!=np，感性上还是希望p=np世界赶紧乱一乱吧毁灭吧 https://t.co/YyAkhoRxpU"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1139393240",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1631434932688920576",
+              "name": "OpenAI"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Artificial Intelligence",
+              "id": "898262889378619392",
+              "name": "Artificial intelligence"
+            }
+          }
+        ],
+        "conversation_id": "2126247045988225240",
+        "created_at": "2026-11-27T09:29:34.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:29:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126247045988225240"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Zhibin992/stat…",
+              "end": 169,
+              "expanded_url": "https://twitter.com/Zhibin992/status/2125955441117069709",
+              "start": 146,
+              "url": "https://t.co/7bPUG1ORMq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126247045988225240",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "如果明天醒来，有人证明了 P = NP（而且给出了跑得够快的算法），人类世界会在 24 小时内直接重启\n\n最先完蛋的肯定是整个互联网。现在所有加密、银行系统、比特币，本质都在赌一件事：猜密码比核对密码难得多。如果这俩难度一样，全世界的锁一秒全废，大概率真得集体拔网线，先退回现金和纸质合同。\n\n但要是能熬过这波混乱，后面就有点科幻了。造新药、做芯片、排全球物流，甚至证明卡了人类几百年的数学猜想，全都会变成顺手算一下的事——因为只要电脑能验卷子，它就能自己把卷子写出来\n\n难怪大部分科学家还是赌 P≠NP。\n\n这世界看着确实不像允许“写卷子和验卷子一样简单”这种 bug 存在的样子"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 2149,
+          "like_count": 17,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125955441117069709",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "如果明天醒来，有人证明了 P = NP（而且给出了跑得够快的算法），人类世界会在 24 小时内直接重启\n\n最先完蛋的肯定是整个互联网。现在所有加密、银行系统、比特币，本质都在赌一件事：猜密码比核对密码难得多。如果这俩难度一样，全世界的锁一秒全废，大概率真得集体拔网线，先退回现金和纸质合同。 https://t.co/7bPUG1ORMq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 💊&🩸/药理学习中  不卖东西不出售物质 hrt2026.1 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 42,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2126302937874096634",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1137,
+          "following_count": 2118,
+          "like_count": 103560,
+          "listed_count": 0,
+          "media_count": 473,
+          "tweet_count": 6104
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-02-01T11:17:33.000Z",
+        "description": "PhD, Founding Staff @ Stealth Startup, World Model/Video Model\nex-Harvard Researcher, Solo Developer, UI/UX designer \nSide building: https://t.co/pzI7NIZk7e",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "peekdesign.space",
+                "end": 156,
+                "expanded_url": "http://peekdesign.space",
+                "start": 133,
+                "url": "https://t.co/pzI7NIZk7e"
+              }
+            ]
+          }
+        },
+        "id": "1139393240",
+        "is_identity_verified": false,
+        "location": "San Francisco, CA",
+        "most_recent_tweet_id": "2126260499688083843",
+        "name": "NoaX",
+        "pinned_tweet_id": "2122972387373350953",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1139393240/1793677531",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116778836188913664/rbpTXx8H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3681,
+          "following_count": 366,
+          "like_count": 4059,
+          "listed_count": 18,
+          "media_count": 81,
+          "tweet_count": 2243
+        },
+        "url": "",
+        "username": "noahatwhere",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

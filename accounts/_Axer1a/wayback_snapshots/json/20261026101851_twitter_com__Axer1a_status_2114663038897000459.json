@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2114634141342028060",
+    "created_at": "2026-10-26T10:18:51.000Z",
+    "display_text_range": [
+      14,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T11:18:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114663038897000459"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1431310640656748545",
+          "start": 0,
+          "username": "igachiba0210"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114663038897000459",
+    "in_reply_to_user_id": "1431310640656748545",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114634141342028060",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@igachiba0210 中国版maimai刚更完prism+"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2114634141342028060",
+        "created_at": "2026-10-26T10:18:51.000Z",
+        "display_text_range": [
+          14,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T11:18:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114663038897000459"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1431310640656748545",
+              "start": 0,
+              "username": "igachiba0210"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114663038897000459",
+        "in_reply_to_user_id": "1431310640656748545",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114634141342028060",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@igachiba0210 中国版maimai刚更完prism+"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1431310640656748545",
+        "conversation_id": "2114634141342028060",
+        "created_at": "2026-10-26T08:24:01.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T09:24:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114634141342028060"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114634141342028060",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 662,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "想和玩音游的人聊聊\n或者想了解一下中国人的日常生活呀～"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2114663038897000459",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1074,
+          "following_count": 2093,
+          "like_count": 97482,
+          "listed_count": 0,
+          "media_count": 460,
+          "tweet_count": 5862
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-27T17:40:32.000Z",
+        "description": "maimai / CHUNITHM / Phigros \nその他音ゲー  舞/プロセカ  舞＆プセ創作譜面   つまらないネタツイ量産  パチスロ  花譜推し  メメントモリ   厳選鍵垢▶@soudane_0210",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 108,
+                "start": 95,
+                "username": "soudane_0210"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/igachiba0210?t…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/igachiba0210?t=FflLU1&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/qkdY5oowOs"
+              }
+            ]
+          }
+        },
+        "id": "1431310640656748545",
+        "is_identity_verified": false,
+        "location": "何見てんだよ。あ？",
+        "most_recent_tweet_id": "2114662995888619605",
+        "name": "ْ",
+        "pinned_tweet_id": "2111811475157418415",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1431310640656748545/1773928461",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034629553637969920/qd9Y9WpC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2447,
+          "following_count": 1402,
+          "like_count": 60660,
+          "listed_count": 4,
+          "media_count": 5019,
+          "tweet_count": 38552
+        },
+        "url": "https://t.co/qkdY5oowOs",
+        "username": "igachiba0210",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114658139048177664"
+      ],
+      "media_source_tweet_id": [
+        "2114658145226391917"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2114660004615905607",
+    "created_at": "2026-10-26T10:06:48.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T11:06:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114660004615905607"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1922572063136686080",
+          "start": 3,
+          "username": "Tya_514"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hDuHgAcTfM",
+          "end": 39,
+          "expanded_url": "https://x.com/Tya_514/status/2114658145226391917/photo/1",
+          "media_key": "3_2114658139048177664",
+          "start": 16,
+          "url": "https://t.co/hDuHgAcTfM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114660004615905607",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2114658139048177664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114658145226391917",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @Tya_514: 色紙 https://t.co/hDuHgAcTfM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1828,
+        "media_key": "3_2114658139048177664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjGX59a8AA6GpY.jpg",
+        "width": 1828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114658139048177664"
+          ],
+          "media_source_tweet_id": [
+            "2114658145226391917"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2114660004615905607",
+        "created_at": "2026-10-26T10:06:48.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T11:06:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114660004615905607"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1922572063136686080",
+              "start": 3,
+              "username": "Tya_514"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hDuHgAcTfM",
+              "end": 39,
+              "expanded_url": "https://x.com/Tya_514/status/2114658145226391917/photo/1",
+              "media_key": "3_2114658139048177664",
+              "start": 16,
+              "url": "https://t.co/hDuHgAcTfM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114660004615905607",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114658139048177664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114658145226391917",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @Tya_514: 色紙 https://t.co/hDuHgAcTfM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114658139048177664"
+          ]
+        },
+        "author_id": "1922572063136686080",
+        "conversation_id": "2114658145226391917",
+        "created_at": "2026-10-26T09:59:24.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T10:59:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114658145226391917"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hDuHgAcTfM",
+              "end": 26,
+              "expanded_url": "https://x.com/Tya_514/status/2114658145226391917/photo/1",
+              "media_key": "3_2114658139048177664",
+              "start": 3,
+              "url": "https://t.co/hDuHgAcTfM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114658145226391917",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114658139048177664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 107,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "色紙 https://t.co/hDuHgAcTfM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2114660004615905607",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1074,
+          "following_count": 2093,
+          "like_count": 97481,
+          "listed_count": 0,
+          "media_count": 460,
+          "tweet_count": 5861
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-14T08:38:57.000Z",
+        "description": "捧（ささげ）です",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/123152940",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/123152940",
+                "start": 0,
+                "url": "https://t.co/Gj1g8qSCWr"
+              }
+            ]
+          }
+        },
+        "id": "1922572063136686080",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114658145226391917",
+        "name": "捧@神居祭D-17,18",
+        "pinned_tweet_id": "2109882357402808781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1922572063136686080/1784401002",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078554039051333632/ffgufB8p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4858,
+          "following_count": 12,
+          "like_count": 1006,
+          "listed_count": 29,
+          "media_count": 93,
+          "tweet_count": 108
+        },
+        "url": "https://t.co/Gj1g8qSCWr",
+        "username": "Tya_514",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

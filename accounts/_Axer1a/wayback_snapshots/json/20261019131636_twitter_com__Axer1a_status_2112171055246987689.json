@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2112164684933837003",
+    "created_at": "2026-10-19T13:16:36.000Z",
+    "display_text_range": [
+      16,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T14:16:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112171055246987689"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1880152342324293632",
+          "start": 0,
+          "username": "xiaoyi00114514"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112171055246987689",
+    "in_reply_to_user_id": "1880152342324293632",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112170188192010678",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaoyi00114514 绿色圆片 白色刻痕圆片和三角片都是30mg，你这种黄色糖豆是15mg好像"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2112164684933837003",
+        "created_at": "2026-10-19T13:16:36.000Z",
+        "display_text_range": [
+          16,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T14:16:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112171055246987689"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1880152342324293632",
+              "start": 0,
+              "username": "xiaoyi00114514"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112171055246987689",
+        "in_reply_to_user_id": "1880152342324293632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112170188192010678",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoyi00114514 绿色圆片 白色刻痕圆片和三角片都是30mg，你这种黄色糖豆是15mg好像"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1880152342324293632",
+        "conversation_id": "2112164684933837003",
+        "created_at": "2026-10-19T13:13:09.000Z",
+        "display_text_range": [
+          9,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T14:13:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112170188192010678"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1494669485214633984",
+              "start": 0,
+              "username": "_Axer1a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112170188192010678",
+        "in_reply_to_user_id": "1494669485214633984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112168402748137685",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_Axer1a 15 mg，低剂量。30 mg太难搞了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2112171055246987689",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1055,
+          "following_count": 2077,
+          "like_count": 95747,
+          "listed_count": 0,
+          "media_count": 457,
+          "tweet_count": 5819
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-17T07:17:18.000Z",
+        "description": "我是亦子 消息太多回不过来了致歉。。\n我最好的朋友@JustMonika97899 @non527523328701\nX上联系不上请加这个🐧3935158744\n最大爱好od宅家刷手机\n互fo会查成分 我很温良不买问问也没关系",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 25,
+                "username": "JustMonika97899"
+              },
+              {
+                "end": 58,
+                "start": 42,
+                "username": "non527523328701"
+              }
+            ]
+          }
+        },
+        "id": "1880152342324293632",
+        "is_identity_verified": false,
+        "location": "右美沙芬栖息之处",
+        "most_recent_tweet_id": "2112170188192010678",
+        "name": "亦子亦子❄️ （右美普瑞有售",
+        "pinned_tweet_id": "2109636842991808888",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1880152342324293632/1792147589",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112106427259195392/S2w-HdT2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 220,
+          "following_count": 259,
+          "like_count": 2200,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 172
+        },
+        "url": "",
+        "username": "xiaoyi00114514",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

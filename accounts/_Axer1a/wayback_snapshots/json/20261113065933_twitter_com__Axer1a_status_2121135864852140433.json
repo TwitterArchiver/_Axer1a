@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2120833381969850876",
+    "created_at": "2026-11-13T06:59:33.000Z",
+    "display_text_range": [
+      12,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T07:59:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121135864852140433"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1898324753351643137",
+          "start": 0,
+          "username": "tasekisiko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121135864852140433",
+    "in_reply_to_user_id": "1898324753351643137",
+    "lang": "tl",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120833381969850876",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tasekisiko dextromethorphan 180-360mg\nPregabalin 225-300mg"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2120833381969850876",
+        "created_at": "2026-11-13T06:59:33.000Z",
+        "display_text_range": [
+          12,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T07:59:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121135864852140433"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1898324753351643137",
+              "start": 0,
+              "username": "tasekisiko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121135864852140433",
+        "in_reply_to_user_id": "1898324753351643137",
+        "lang": "tl",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120833381969850876",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tasekisiko dextromethorphan 180-360mg\nPregabalin 225-300mg"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1898324753351643137",
+        "conversation_id": "2120833381969850876",
+        "created_at": "2026-11-12T10:57:36.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:57:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120833381969850876"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120833381969850876",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 71,
+          "impression_count": 30722,
+          "like_count": 792,
+          "quote_count": 15,
+          "reply_count": 34,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "ODしたことないから経験者に教えて欲しいんだけど\n初めてのODって何飲んだらいーの？！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby/mtx 07年生 非健全 💊&🩸/药理学习中  不卖东西不出售物质\n恋人@wushibirch8964         \n29元1000g不限时vpn https://t.co/tzavRF1rYv",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 45,
+                "username": "wushibirch8964"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "tz86.vip/#/register?cod…",
+                "end": 108,
+                "expanded_url": "https://www.tz86.vip/#/register?code=OIafQmNt",
+                "start": 85,
+                "url": "https://t.co/tzavRF1rYv"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2121135864852140433",
+        "name": "v10L3T",
+        "pinned_tweet_id": "2089257044322963893",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1123,
+          "following_count": 2105,
+          "like_count": 101071,
+          "listed_count": 0,
+          "media_count": 469,
+          "tweet_count": 5989
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-08T10:48:13.000Z",
+        "description": "他責思考",
+        "id": "1898324753351643137",
+        "is_identity_verified": false,
+        "location": "インターネット",
+        "most_recent_tweet_id": "2121000259862282641",
+        "name": "他責ﾁｬﾝ‼️",
+        "pinned_tweet_id": "2120144205616206058",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1898324753351643137/1794548513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120141985407500288/ADxpsAWs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56,
+          "following_count": 56,
+          "like_count": 1195,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 27
+        },
+        "url": "",
+        "username": "tasekisiko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
