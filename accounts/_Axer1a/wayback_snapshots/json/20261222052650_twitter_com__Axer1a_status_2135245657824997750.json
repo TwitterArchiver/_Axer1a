@@ -1,0 +1,266 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2133130645195166205",
+    "created_at": "2026-12-22T05:26:50.000Z",
+    "display_text_range": [
+      16,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T06:26:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135245657824997750"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1871712614642040832",
+          "start": 0,
+          "username": "Alcedoatthis64"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135245657824997750",
+    "in_reply_to_user_id": "1871712614642040832",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133130645195166205",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "@Alcedoatthis64 哪位群友"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2133130581999603712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZpm9meb0AA-Gca.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2133130581991124992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZpm9mcacAAbshE.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2133130645195166205",
+        "created_at": "2026-12-22T05:26:50.000Z",
+        "display_text_range": [
+          16,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T06:26:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135245657824997750"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1871712614642040832",
+              "start": 0,
+              "username": "Alcedoatthis64"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135245657824997750",
+        "in_reply_to_user_id": "1871712614642040832",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133130645195166205",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "@Alcedoatthis64 哪位群友"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133130581999603712",
+            "3_2133130581991124992"
+          ]
+        },
+        "author_id": "1871712614642040832",
+        "conversation_id": "2133130645195166205",
+        "created_at": "2026-12-16T09:22:32.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T10:22:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133130645195166205"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bGFFCX8VCu",
+              "end": 30,
+              "expanded_url": "https://x.com/Alcedoatthis64/status/2133130645195166205/photo/1",
+              "media_key": "3_2133130581999603712",
+              "start": 7,
+              "url": "https://t.co/bGFFCX8VCu"
+            },
+            {
+              "display_url": "pic.x.com/bGFFCX8VCu",
+              "end": 30,
+              "expanded_url": "https://x.com/Alcedoatthis64/status/2133130645195166205/photo/2",
+              "media_key": "3_2133130581991124992",
+              "start": 7,
+              "url": "https://t.co/bGFFCX8VCu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133130645195166205",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2133130581999603712"
+          },
+          {
+            "media_key": "3_2133130581991124992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 110,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "following",
+        "text": "4homet https://t.co/bGFFCX8VCu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "/",
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2135245657824997750",
+        "name": "-1",
+        "pinned_tweet_id": "2134278373925105973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1141,
+          "following_count": 2135,
+          "like_count": 106505,
+          "listed_count": 0,
+          "media_count": 483,
+          "tweet_count": 6218
+        },
+        "url": "",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-25T00:20:51.000Z",
+        "description": "请确认有你感兴趣的成分再fo我 不用礼貌性回fo 本人爱搞单机 小号：@kakapo123456 被捂嘴了会用\nPlatoniromanticAegosexual//she/they\n全网最尊重夜鹰的账号/黎明杀机/观鸟/嗑药/文艺电影/酷儿电影/盯鞋/类银河恶魔城/百合电影漫画",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 48,
+                "start": 35,
+                "username": "kakapo123456"
+              }
+            ]
+          }
+        },
+        "id": "1871712614642040832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2135243709319119126",
+        "name": "Transitional Bird",
+        "pinned_tweet_id": "2126722028287988165",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1871712614642040832/1794078406",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132195873157500928/GM4yQdcE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53,
+          "following_count": 103,
+          "like_count": 6610,
+          "listed_count": 1,
+          "media_count": 123,
+          "tweet_count": 1927
+        },
+        "url": "",
+        "username": "Alcedoatthis64",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

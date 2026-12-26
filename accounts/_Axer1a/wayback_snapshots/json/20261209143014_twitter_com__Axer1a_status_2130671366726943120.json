@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2130671366726943120",
+    "created_at": "2026-12-09T14:30:14.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T15:30:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130671366726943120"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/zhu0588/status…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/zhu0588/status/2130567907906363528",
+          "start": 7,
+          "url": "https://t.co/7A47tFpcaU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130671366726943120",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130567907906363528",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "哈姆？哈姆！ https://t.co/7A47tFpcaU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 621,
+        "media_key": "3_2130567904529920000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZFMOI9asAAXpmK.jpg",
+        "width": 440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2130671366726943120",
+        "created_at": "2026-12-09T14:30:14.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T15:30:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130671366726943120"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zhu0588/status…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/zhu0588/status/2130567907906363528",
+              "start": 7,
+              "url": "https://t.co/7A47tFpcaU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130671366726943120",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130567907906363528",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哈姆？哈姆！ https://t.co/7A47tFpcaU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130567904529920000"
+          ]
+        },
+        "author_id": "2853407766",
+        "conversation_id": "2130567907906363528",
+        "created_at": "2026-12-09T07:39:07.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T08:39:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130567907906363528"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xtpmE0jGT7",
+              "end": 34,
+              "expanded_url": "https://x.com/zhu0588/status/2130567907906363528/photo/1",
+              "media_key": "3_2130567904529920000",
+              "start": 11,
+              "url": "https://t.co/xtpmE0jGT7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130567907906363528",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130567904529920000"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 33,
+          "impression_count": 16454,
+          "like_count": 98,
+          "quote_count": 1,
+          "reply_count": 11,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "共军超强外语喊话教材 https://t.co/xtpmE0jGT7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 非健全 💊&🩸&🐦&🍥/药理学习中/病み垢  不卖东西不出售物质 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 44,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2130671366726943120",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2127790021998706756",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1130,
+          "following_count": 2117,
+          "like_count": 104590,
+          "listed_count": 0,
+          "media_count": 481,
+          "tweet_count": 6197
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-10-12T18:27:07.000Z",
+        "description": "中国未来大趋势：经济危机--社会动荡--专制垮台",
+        "id": "2853407766",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130628503020486832",
+        "name": "朱韵和",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2853407766/1694653623",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/633313799383060480/3SqyD6-x_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 522473,
+          "following_count": 364,
+          "like_count": 398,
+          "listed_count": 1527,
+          "media_count": 67043,
+          "tweet_count": 92326
+        },
+        "url": "",
+        "username": "zhu0588",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

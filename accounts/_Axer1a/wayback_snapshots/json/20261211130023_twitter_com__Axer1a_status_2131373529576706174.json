@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2130952684471722148",
+    "created_at": "2026-12-11T13:00:23.000Z",
+    "display_text_range": [
+      14,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T14:00:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131373529576706174"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2098600331265683456",
+          "start": 0,
+          "username": "_digitalward"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131373529576706174",
+    "in_reply_to_user_id": "2098600331265683456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130961576471728166",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_digitalward 是这个歌姬比较冷门，用这个歌姬的歌恰好曲风我都比较喜欢，可能也是声线的原因"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2130952684471722148",
+        "created_at": "2026-12-11T13:00:23.000Z",
+        "display_text_range": [
+          14,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T14:00:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131373529576706174"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2098600331265683456",
+              "start": 0,
+              "username": "_digitalward"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131373529576706174",
+        "in_reply_to_user_id": "2098600331265683456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130961576471728166",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_digitalward 是这个歌姬比较冷门，用这个歌姬的歌恰好曲风我都比较喜欢，可能也是声线的原因"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2098600331265683456",
+        "conversation_id": "2130952684471722148",
+        "created_at": "2026-12-10T09:43:25.000Z",
+        "display_text_range": [
+          9,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T10:43:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130961576471728166"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1494669485214633984",
+              "start": 0,
+              "username": "_Axer1a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130961576471728166",
+        "in_reply_to_user_id": "1494669485214633984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 25,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130952684471722148",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_Axer1a 小护士是声音本来就很美丽..."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 非健全 💊&🩸&🐦&🍥/药理学习中/病み垢  不卖东西不出售物质 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 44,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2131373529576706174",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2127790021998706756",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1129,
+          "following_count": 2113,
+          "like_count": 104855,
+          "listed_count": 0,
+          "media_count": 481,
+          "tweet_count": 6205
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T02:32:34.000Z",
+        "description": "✚ ID | 電子療養室 天使00号໒꒱\nロプ（Ropu）icon: @moonmyx_\n水色医療 X 電子天使 X 無機質\n淡い電子世界で生息中… よろしく...",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 35,
+                "username": "moonmyx_"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "SystemOnline.IO",
+                "end": 23,
+                "expanded_url": "http://SystemOnline.IO",
+                "start": 0,
+                "url": "https://t.co/rx3yMktYNc"
+              }
+            ]
+          }
+        },
+        "id": "2098600331265683456",
+        "is_identity_verified": false,
+        "location": "透明な記憶を保存する場所。",
+        "most_recent_tweet_id": "2131361338656202957",
+        "name": "電子療養室 ໒꒱",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098600331265683456/1795636779",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126698627087396864/9p3iNM16_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 268,
+          "following_count": 295,
+          "like_count": 770,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 911
+        },
+        "url": "https://t.co/rx3yMktYNc",
+        "username": "_digitalward",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

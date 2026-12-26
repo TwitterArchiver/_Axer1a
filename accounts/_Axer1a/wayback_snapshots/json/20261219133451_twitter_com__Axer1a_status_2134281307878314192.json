@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2134091452116611072"
+      ],
+      "media_source_tweet_id": [
+        "2134091459582406687"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2134281307878314192",
+    "created_at": "2026-12-19T13:34:51.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T14:34:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134281307878314192"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1983145773731852290",
+          "start": 3,
+          "username": "q7grt"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/codVo2ir84",
+          "end": 34,
+          "expanded_url": "https://x.com/q7grt/status/2134091459582406687/photo/1",
+          "media_key": "3_2134091452116611072",
+          "start": 11,
+          "url": "https://t.co/codVo2ir84"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134281307878314192",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2134091452116611072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134091459582406687",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @q7grt: https://t.co/codVo2ir84"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2134091452116611072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ3Q3mmbsAAHkRv.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134091452116611072"
+          ],
+          "media_source_tweet_id": [
+            "2134091459582406687"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2134281307878314192",
+        "created_at": "2026-12-19T13:34:51.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T14:34:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134281307878314192"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1983145773731852290",
+              "start": 3,
+              "username": "q7grt"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/codVo2ir84",
+              "end": 34,
+              "expanded_url": "https://x.com/q7grt/status/2134091459582406687/photo/1",
+              "media_key": "3_2134091452116611072",
+              "start": 11,
+              "url": "https://t.co/codVo2ir84"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134281307878314192",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2134091452116611072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134091459582406687",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @q7grt: https://t.co/codVo2ir84"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134091452116611072"
+          ]
+        },
+        "author_id": "1983145773731852290",
+        "conversation_id": "2134091459582406687",
+        "created_at": "2026-12-19T01:00:28.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T02:00:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134091459582406687"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/codVo2ir84",
+              "end": 23,
+              "expanded_url": "https://x.com/q7grt/status/2134091459582406687/photo/1",
+              "media_key": "3_2134091452116611072",
+              "start": 0,
+              "url": "https://t.co/codVo2ir84"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134091459582406687",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2134091452116611072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 1870,
+          "like_count": 288,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/codVo2ir84"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "/",
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2134281307878314192",
+        "name": "-1",
+        "pinned_tweet_id": "2134278373925105973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1135,
+          "following_count": 2124,
+          "like_count": 105514,
+          "listed_count": 0,
+          "media_count": 483,
+          "tweet_count": 6209
+        },
+        "url": "",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-28T12:16:22.000Z",
+        "description": "@3xwxr FA #噂のあの子の1フレーム",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 22,
+                "start": 10,
+                "tag": "噂のあの子の1フレーム"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 6,
+                "start": 0,
+                "username": "3xwxr"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "note.com/run_4r/portal",
+                "end": 23,
+                "expanded_url": "https://note.com/run_4r/portal",
+                "start": 0,
+                "url": "https://t.co/USoclbjfGh"
+              }
+            ]
+          }
+        },
+        "id": "1983145773731852290",
+        "is_identity_verified": false,
+        "location": "F外通知無し",
+        "most_recent_tweet_id": "2134197155401482734",
+        "name": "るん",
+        "pinned_tweet_id": "2116102174908584351",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983145773731852290/1794197232",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050328257527226368/FgdcF64b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 401,
+          "following_count": 22,
+          "like_count": 192,
+          "listed_count": 3,
+          "media_count": 104,
+          "tweet_count": 132
+        },
+        "url": "https://t.co/USoclbjfGh",
+        "username": "q7grt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

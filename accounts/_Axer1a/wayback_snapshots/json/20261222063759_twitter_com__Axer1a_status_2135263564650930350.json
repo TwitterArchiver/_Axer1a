@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2134644292320927744"
+      ],
+      "media_source_tweet_id": [
+        "2134644298058731792"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2135263564650930350",
+    "created_at": "2026-12-22T06:37:59.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T07:37:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135263564650930350"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1184392345719980033",
+          "start": 3,
+          "username": "kokera_yz"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/C1kSv6lhbH",
+          "end": 44,
+          "expanded_url": "https://x.com/kokera_yz/status/2134644298058731792/photo/1",
+          "media_key": "3_2134644292320927744",
+          "start": 21,
+          "url": "https://t.co/C1kSv6lhbH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135263564650930350",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2134644292320927744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 88
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134644298058731792",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kokera_yz: らくがき〜 https://t.co/C1kSv6lhbH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 768,
+        "media_key": "3_2134644292320927744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ_HrI2aoAAzy0N.jpg",
+        "width": 768
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134644292320927744"
+          ],
+          "media_source_tweet_id": [
+            "2134644298058731792"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2135263564650930350",
+        "created_at": "2026-12-22T06:37:59.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T07:37:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135263564650930350"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1184392345719980033",
+              "start": 3,
+              "username": "kokera_yz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/C1kSv6lhbH",
+              "end": 44,
+              "expanded_url": "https://x.com/kokera_yz/status/2134644298058731792/photo/1",
+              "media_key": "3_2134644292320927744",
+              "start": 21,
+              "url": "https://t.co/C1kSv6lhbH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135263564650930350",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2134644292320927744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 88
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134644298058731792",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kokera_yz: らくがき〜 https://t.co/C1kSv6lhbH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134644292320927744"
+          ]
+        },
+        "author_id": "1184392345719980033",
+        "conversation_id": "2134644298058731792",
+        "created_at": "2026-12-20T13:37:15.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T14:37:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134644298058731792"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/C1kSv6lhbH",
+              "end": 29,
+              "expanded_url": "https://x.com/kokera_yz/status/2134644298058731792/photo/1",
+              "media_key": "3_2134644292320927744",
+              "start": 6,
+              "url": "https://t.co/C1kSv6lhbH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134644298058731792",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2134644292320927744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 113,
+          "impression_count": 6996,
+          "like_count": 881,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 88
+        },
+        "reply_settings": "everyone",
+        "text": "らくがき〜 https://t.co/C1kSv6lhbH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "/",
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2135263564650930350",
+        "name": "-1",
+        "pinned_tweet_id": "2134278373925105973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1142,
+          "following_count": 2137,
+          "like_count": 106530,
+          "listed_count": 0,
+          "media_count": 483,
+          "tweet_count": 6222
+        },
+        "url": "",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-10-16T08:55:25.000Z",
+        "description": "18↑ 雑多垢。主にダンロン（王馬最推し。百王、最王、他王馬受けが好きです。地雷はほぼ無し。ネタバレあり。ここでカプ絵を描くことはないです。）\n他作品➝プリキュア/プロセカ/ユメステ\n交換垢が死んでる為、この垢から募集声掛けする事多々あり。/腐女子/無言フォロー失礼します",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "profcard.info/u/cSCwo1Y4L5Po…",
+                "end": 23,
+                "expanded_url": "https://profcard.info/u/cSCwo1Y4L5PoBaG2cn8Z4lBNlu83",
+                "start": 0,
+                "url": "https://t.co/V7xeziOqwc"
+              }
+            ]
+          }
+        },
+        "id": "1184392345719980033",
+        "is_identity_verified": false,
+        "location": "推しの後ろ",
+        "most_recent_tweet_id": "2135007957821853711",
+        "name": "杮@暇人",
+        "pinned_tweet_id": "2132422230445555819",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1184392345719980033/1741968316",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086787689760858112/dkNBD7KV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2348,
+          "following_count": 293,
+          "like_count": 16164,
+          "listed_count": 0,
+          "media_count": 660,
+          "tweet_count": 15782
+        },
+        "url": "https://t.co/V7xeziOqwc",
+        "username": "kokera_yz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

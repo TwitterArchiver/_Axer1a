@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2135778602038013952"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2135778608295928005",
+    "created_at": "2026-12-23T16:44:35.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-23T17:44:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2135778608295928005"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ARNixouO3e",
+          "end": 32,
+          "expanded_url": "https://x.com/_Axer1a/status/2135778608295928005/photo/1",
+          "media_key": "3_2135778602038013952",
+          "start": 9,
+          "url": "https://t.co/ARNixouO3e"
+        },
+        {
+          "display_url": "x.com/Yuki1161_pcpy/…",
+          "end": 56,
+          "expanded_url": "https://twitter.com/Yuki1161_pcpy/status/2135777749583487006",
+          "start": 33,
+          "url": "https://t.co/goGZFJopXm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135778608295928005",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2135778602038013952"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135777749583487006",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "懒得去医院开精二 https://t.co/ARNixouO3e https://t.co/goGZFJopXm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1180,
+        "media_key": "3_2135778602038013952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaPPUp1bMAAHDOu.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1180,
+        "media_key": "3_2135777605718839298",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaPOaqQbEAIx8fb.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1180,
+        "media_key": "3_2135777695330164736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaPOf4FbYAAZXyO.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135778602038013952"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2135778608295928005",
+        "created_at": "2026-12-23T16:44:35.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T17:44:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135778608295928005"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ARNixouO3e",
+              "end": 32,
+              "expanded_url": "https://x.com/_Axer1a/status/2135778608295928005/photo/1",
+              "media_key": "3_2135778602038013952",
+              "start": 9,
+              "url": "https://t.co/ARNixouO3e"
+            },
+            {
+              "display_url": "x.com/Yuki1161_pcpy/…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/Yuki1161_pcpy/status/2135777749583487006",
+              "start": 33,
+              "url": "https://t.co/goGZFJopXm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135778608295928005",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2135778602038013952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135777749583487006",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "懒得去医院开精二 https://t.co/ARNixouO3e https://t.co/goGZFJopXm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135777605718839298",
+            "3_2135777695330164736"
+          ]
+        },
+        "author_id": "2114973531176112128",
+        "conversation_id": "2135777749583487006",
+        "created_at": "2026-12-23T16:41:10.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T17:41:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135777749583487006"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7HI7i0JZaY",
+              "end": 30,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2135777749583487006/photo/1",
+              "media_key": "3_2135777605718839298",
+              "start": 7,
+              "url": "https://t.co/7HI7i0JZaY"
+            },
+            {
+              "display_url": "pic.x.com/7HI7i0JZaY",
+              "end": 30,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2135777749583487006/photo/2",
+              "media_key": "3_2135777695330164736",
+              "start": 7,
+              "url": "https://t.co/7HI7i0JZaY"
+            },
+            {
+              "display_url": "x.com/WorstCat/statu…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/WorstCat/status/2071615813791121484",
+              "start": 31,
+              "url": "https://t.co/xQDtGq7Eir"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135777749583487006",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2135777605718839298"
+          },
+          {
+            "media_key": "3_2135777695330164736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2071615813791121484",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "岐是个小资历 https://t.co/7HI7i0JZaY https://t.co/xQDtGq7Eir"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "/",
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2135778608295928005",
+        "name": "-1",
+        "pinned_tweet_id": "2134278373925105973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1144,
+          "following_count": 2152,
+          "like_count": 107115,
+          "listed_count": 0,
+          "media_count": 486,
+          "tweet_count": 6242
+        },
+        "url": "",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T06:54:14.000Z",
+        "description": "——『天空と世界』\n唯一 @kyaru_y33 \n@Yuki1161_13 信者",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 13,
+                "username": "kyaru_y33"
+              },
+              {
+                "end": 37,
+                "start": 25,
+                "username": "Yuki1161_13"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy",
+                "start": 0,
+                "url": "https://t.co/RSnRV8boVj"
+              }
+            ]
+          }
+        },
+        "id": "2114973531176112128",
+        "is_identity_verified": false,
+        "location": "シャツノミヤ地区 北校C棟の屋上",
+        "most_recent_tweet_id": "2135777749583487006",
+        "name": "Down the Rabbit-Hole ✝️#心宿二",
+        "pinned_tweet_id": "2135629782356488384",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114973531176112128/1798008122",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2135682549016088577/-7tCqizF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 480,
+          "following_count": 419,
+          "like_count": 226,
+          "listed_count": 1,
+          "media_count": 37,
+          "tweet_count": 560
+        },
+        "url": "https://t.co/RSnRV8boVj",
+        "username": "Yuki1161_pcpy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

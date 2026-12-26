@@ -1,0 +1,280 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2130206946435461355",
+    "created_at": "2026-12-09T06:56:57.000Z",
+    "display_text_range": [
+      17,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T07:56:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130557295390298453"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1766616136936759296",
+          "start": 0,
+          "username": "GertrudMan66504"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130557295390298453",
+    "in_reply_to_user_id": "1766616136936759296",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130206946435461355",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GertrudMan66504 口味挺重"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2772,
+        "media_key": "3_2130206931952500736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZAD6xUagAA_TgU.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2130206946435461355",
+        "created_at": "2026-12-09T06:56:57.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T07:56:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130557295390298453"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1766616136936759296",
+              "start": 0,
+              "username": "GertrudMan66504"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130557295390298453",
+        "in_reply_to_user_id": "1766616136936759296",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130206946435461355",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GertrudMan66504 口味挺重"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130206931952500736"
+          ]
+        },
+        "author_id": "1766616136936759296",
+        "conversation_id": "2130206946435461355",
+        "created_at": "2026-12-08T07:44:48.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T08:44:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130206946435461355"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yxk3Q9UmQ7",
+              "end": 28,
+              "expanded_url": "https://x.com/GertrudMan66504/status/2130206946435461355/photo/1",
+              "media_key": "3_2130206931952500736",
+              "start": 5,
+              "url": "https://t.co/yxk3Q9UmQ7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130206946435461355",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2130206931952500736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 452,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我操棍父 https://t.co/yxk3Q9UmQ7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 非健全 💊&🩸&🐦&🍥/药理学习中/病み垢  不卖东西不出售物质 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 44,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2130557295390298453",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2127790021998706756",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1128,
+          "following_count": 2117,
+          "like_count": 104560,
+          "listed_count": 0,
+          "media_count": 481,
+          "tweet_count": 6196
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-10T00:04:56.000Z",
+        "description": "防炸:@LeidaMauri15569                                                                           死了还要玩",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 3,
+                "username": "LeidaMauri15569"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ot78725",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ot78725",
+                "start": 0,
+                "url": "https://t.co/S7HTaFqgJ8"
+              }
+            ]
+          }
+        },
+        "id": "1766616136936759296",
+        "is_identity_verified": false,
+        "location": "沃尔库塔-5",
+        "most_recent_tweet_id": "2130553002050441293",
+        "name": "OT夏树",
+        "pinned_tweet_id": "2128395535493320903",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1766616136936759296/1795359721",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124518766507896833/J_e8ve_d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 175,
+          "following_count": 170,
+          "like_count": 1071,
+          "listed_count": 0,
+          "media_count": 47,
+          "tweet_count": 404
+        },
+        "url": "https://t.co/S7HTaFqgJ8",
+        "username": "GertrudMan66504",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

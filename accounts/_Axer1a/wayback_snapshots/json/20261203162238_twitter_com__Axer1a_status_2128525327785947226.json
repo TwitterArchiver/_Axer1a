@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2128525327785947226",
+    "created_at": "2026-12-03T16:22:38.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T17:22:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128525327785947226"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Xuyus28/status…",
+          "end": 62,
+          "expanded_url": "https://twitter.com/Xuyus28/status/2128504547048141240",
+          "start": 39,
+          "url": "https://t.co/7qndhC5oeu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128525327785947226",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128504547048141240",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "大概是我还在上初中的时候就点过这家，一吃嫩的不正常全是合成肉，之后再也没点过 https://t.co/7qndhC5oeu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1455,
+        "media_key": "3_2128501523261136896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYn0263boAAzmco.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2128525327785947226",
+        "created_at": "2026-12-03T16:22:38.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T17:22:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128525327785947226"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Xuyus28/status…",
+              "end": 62,
+              "expanded_url": "https://twitter.com/Xuyus28/status/2128504547048141240",
+              "start": 39,
+              "url": "https://t.co/7qndhC5oeu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128525327785947226",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128504547048141240",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "大概是我还在上初中的时候就点过这家，一吃嫩的不正常全是合成肉，之后再也没点过 https://t.co/7qndhC5oeu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128501523261136896"
+          ]
+        },
+        "author_id": "1837433956796715010",
+        "conversation_id": "2128504547048141240",
+        "created_at": "2026-12-03T15:00:04.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T16:00:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128504547048141240"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0E4LODwd54",
+              "end": 55,
+              "expanded_url": "https://x.com/Xuyus28/status/2128504547048141240/photo/1",
+              "media_key": "3_2128501523261136896",
+              "start": 32,
+              "url": "https://t.co/0E4LODwd54"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128504547048141240",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128501523261136896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2554,
+          "like_count": 19,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "怪不得肉饼这么爆汁这么香 原来全是假的！￼￼￼￼￼￼￼￼￼￼￼ https://t.co/0E4LODwd54"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "=汐音 enby 非健全 💊&🩸&🐦&🍥/药理学习中/病み垢  不卖东西不出售物质 恋人@wushibirch8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 44,
+                "username": "wushibirch8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/v10l3t86032",
+                "end": 23,
+                "expanded_url": "https://ngl.link/v10l3t86032",
+                "start": 0,
+                "url": "https://t.co/Pe8etzg87D"
+              }
+            ]
+          }
+        },
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2128525327785947226",
+        "name": "16.80575802",
+        "pinned_tweet_id": "2127790021998706756",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1138,
+          "following_count": 2121,
+          "like_count": 104196,
+          "listed_count": 0,
+          "media_count": 482,
+          "tweet_count": 6182
+        },
+        "url": "https://t.co/Pe8etzg87D",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-21T10:09:38.000Z",
+        "description": "祝大家天天开心💓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/AtlasAIGroup",
+                "end": 23,
+                "expanded_url": "https://t.me/AtlasAIGroup",
+                "start": 0,
+                "url": "https://t.co/3i2v2CsraQ"
+              }
+            ]
+          }
+        },
+        "id": "1837433956796715010",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128519634093769052",
+        "name": "泰瑞",
+        "pinned_tweet_id": "2128285590084808784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1837433956796715010/1796242264",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128220221353951232/DR3W7_9d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3063,
+          "following_count": 2810,
+          "like_count": 27921,
+          "listed_count": 6,
+          "media_count": 249,
+          "tweet_count": 20436
+        },
+        "url": "https://t.co/3i2v2CsraQ",
+        "username": "Xuyus28",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

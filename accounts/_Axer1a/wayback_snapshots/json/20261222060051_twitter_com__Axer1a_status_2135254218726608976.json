@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2134988600974675968"
+      ],
+      "media_source_tweet_id": [
+        "2134988605659713660"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2135254218726608976",
+    "created_at": "2026-12-22T06:00:51.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T07:00:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135254218726608976"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 20,
+          "start": 17,
+          "tag": "創作"
+        },
+        {
+          "end": 24,
+          "start": 21,
+          "tag": "oc"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2084204164188659712",
+          "start": 3,
+          "username": "plankton__1"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/weDmKfsKxE",
+          "end": 48,
+          "expanded_url": "https://x.com/plankton__1/status/2134988605659713660/photo/1",
+          "media_key": "3_2134988600974675968",
+          "start": 25,
+          "url": "https://t.co/weDmKfsKxE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135254218726608976",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2134988600974675968"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 24
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134988605659713660",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @plankton__1: #創作 #oc https://t.co/weDmKfsKxE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1200,
+        "media_key": "3_2134988600974675968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEA0iiakAAeEUC.jpg",
+        "width": 1061
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134988600974675968"
+          ],
+          "media_source_tweet_id": [
+            "2134988605659713660"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2135254218726608976",
+        "created_at": "2026-12-22T06:00:51.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T07:00:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135254218726608976"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 17,
+              "tag": "創作"
+            },
+            {
+              "end": 24,
+              "start": 21,
+              "tag": "oc"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2084204164188659712",
+              "start": 3,
+              "username": "plankton__1"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/weDmKfsKxE",
+              "end": 48,
+              "expanded_url": "https://x.com/plankton__1/status/2134988605659713660/photo/1",
+              "media_key": "3_2134988600974675968",
+              "start": 25,
+              "url": "https://t.co/weDmKfsKxE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135254218726608976",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2134988600974675968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 24
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134988605659713660",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @plankton__1: #創作 #oc https://t.co/weDmKfsKxE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2134988600974675968"
+          ]
+        },
+        "author_id": "2084204164188659712",
+        "conversation_id": "2134988605659713660",
+        "created_at": "2026-12-21T12:25:24.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T13:25:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134988605659713660"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "創作"
+            },
+            {
+              "end": 7,
+              "start": 4,
+              "tag": "oc"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/weDmKfsKxE",
+              "end": 31,
+              "expanded_url": "https://x.com/plankton__1/status/2134988605659713660/photo/1",
+              "media_key": "3_2134988600974675968",
+              "start": 8,
+              "url": "https://t.co/weDmKfsKxE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134988605659713660",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2134988600974675968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 2311,
+          "like_count": 272,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 24
+        },
+        "reply_settings": "everyone",
+        "text": "#創作 #oc https://t.co/weDmKfsKxE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "/",
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2135254218726608976",
+        "name": "-1",
+        "pinned_tweet_id": "2134278373925105973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1141,
+          "following_count": 2135,
+          "like_count": 106517,
+          "listed_count": 0,
+          "media_count": 483,
+          "tweet_count": 6220
+        },
+        "url": "",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-03T09:16:44.000Z",
+        "description": "雑多\nいまのところ、TADC/GOB/創作を描く予定\n🗝@0LzrEeKFXy85668",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 28,
+                "username": "0LzrEeKFXy85668"
+              }
+            ]
+          }
+        },
+        "id": "2084204164188659712",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2135230745195258298",
+        "name": "抽象名詞",
+        "pinned_tweet_id": "2134988605659713660",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2084204164188659712/1788663809",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126858326260822016/VPDm5M1G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 91,
+          "following_count": 65,
+          "like_count": 505,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 170
+        },
+        "url": "",
+        "username": "plankton__1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

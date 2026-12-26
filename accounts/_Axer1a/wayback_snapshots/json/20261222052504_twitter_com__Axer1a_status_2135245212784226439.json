@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2135231658492330304",
+    "created_at": "2026-12-22T05:25:04.000Z",
+    "display_text_range": [
+      14,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T06:25:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135245212784226439"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2047879211168493568",
+          "start": 0,
+          "username": "aberyoheiabe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135245212784226439",
+    "in_reply_to_user_id": "2047879211168493568",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135231658492330304",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@aberyoheiabe 蹲蹲"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1460,
+        "media_key": "3_2135231622970814464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaHd2SBbMAABd6s.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1628,
+        "media_key": "3_2135231630910595072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaHd2vmaoAA37P1.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1528,
+        "media_key": "3_2135231642268839936",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaHd3Z6bsAA2Ze7.jpg",
+        "width": 2160
+      },
+      {
+        "height": 1037,
+        "media_key": "3_2135231651420753921",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaHd38Aa0AEES4M.jpg",
+        "width": 1037
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2135231658492330304",
+        "created_at": "2026-12-22T05:25:04.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T06:25:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135245212784226439"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2047879211168493568",
+              "start": 0,
+              "username": "aberyoheiabe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135245212784226439",
+        "in_reply_to_user_id": "2047879211168493568",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135231658492330304",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@aberyoheiabe 蹲蹲"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135231622970814464",
+            "3_2135231630910595072",
+            "3_2135231642268839936",
+            "3_2135231651420753921"
+          ]
+        },
+        "author_id": "2047879211168493568",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2135231658492330304",
+        "created_at": "2026-12-22T04:31:12.000Z",
+        "display_text_range": [
+          0,
+          172
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T05:31:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135231658492330304"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/obJrSj5A7h",
+              "end": 196,
+              "expanded_url": "https://x.com/aberyoheiabe/status/2135231658492330304/photo/1",
+              "media_key": "3_2135231622970814464",
+              "start": 173,
+              "url": "https://t.co/obJrSj5A7h"
+            },
+            {
+              "display_url": "pic.x.com/obJrSj5A7h",
+              "end": 196,
+              "expanded_url": "https://x.com/aberyoheiabe/status/2135231658492330304/photo/2",
+              "media_key": "3_2135231630910595072",
+              "start": 173,
+              "url": "https://t.co/obJrSj5A7h"
+            },
+            {
+              "display_url": "pic.x.com/obJrSj5A7h",
+              "end": 196,
+              "expanded_url": "https://x.com/aberyoheiabe/status/2135231658492330304/photo/3",
+              "media_key": "3_2135231642268839936",
+              "start": 173,
+              "url": "https://t.co/obJrSj5A7h"
+            },
+            {
+              "display_url": "pic.x.com/obJrSj5A7h",
+              "end": 196,
+              "expanded_url": "https://x.com/aberyoheiabe/status/2135231658492330304/photo/4",
+              "media_key": "3_2135231651420753921",
+              "start": 173,
+              "url": "https://t.co/obJrSj5A7h"
+            },
+            {
+              "display_url": "x.com/aberyoheiabe/s…",
+              "end": 220,
+              "expanded_url": "https://twitter.com/aberyoheiabe/status/2135186337028542598",
+              "start": 197,
+              "url": "https://t.co/tzCGmVbIKP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135231658492330304",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2135231622970814464"
+          },
+          {
+            "media_key": "3_2135231630910595072"
+          },
+          {
+            "media_key": "3_2135231642268839936"
+          },
+          {
+            "media_key": "3_2135231651420753921"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 167,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135186337028542598",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "千fo抽奖🩵\n一等奖:6gpr+水色关爱吊牌+阿p发夹+超天酱老鼠干\n二等奖:6gpr+红色关爱吊牌+阿p发夹+糖糖老鼠干\n三等奖:4gpr+水色音薬挂件+水色美工刀\n四等奖(两份）:2gpr+水色音薬挂件+水色住院腕带\n条件:赞+转+关+评\n都是pdd小玩意哇希望大家不要嫌弃…\n我从评论里用Gemini随机抽取!\n截止时间10.25 晚8点 https://t.co/obJrSj5A7h https://t.co/tzCGmVbIKP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "/",
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2135245212784226439",
+        "name": "-1",
+        "pinned_tweet_id": "2134278373925105973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1141,
+          "following_count": 2135,
+          "like_count": 106504,
+          "listed_count": 0,
+          "media_count": 483,
+          "tweet_count": 6217
+        },
+        "url": "",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-25T03:24:13.000Z",
+        "description": "⊹ 𝚜𝚞𝚣𝚞𝚖𝚎 ⊹ サブ垢：@aberyoheiszm⌇𝟢𝟧⌇天使/水色界隈 🫧\nメンヘラ  ✟  依存症  ✟  〇Ð ✟ お掃除 💉\n​*⑅୨୧  無言フォローでお迎え​  ୨୧⑅* \n仲良くしてくれる子 DM待ってます💤\n​他担・他界隈様◎同担◎看成分互fo嘿嘿Ი ᰍ ݃ ݁ᣟ݂",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 28,
+                "start": 15,
+                "username": "aberyoheiszm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "bsky.app/profile/aberyo…",
+                "end": 23,
+                "expanded_url": "https://bsky.app/profile/aberyoheiskm.bsky.social",
+                "start": 0,
+                "url": "https://t.co/8Sfw0dOLQB"
+              }
+            ]
+          }
+        },
+        "id": "2047879211168493568",
+        "is_identity_verified": false,
+        "location": "地獄の監禁室",
+        "most_recent_tweet_id": "2135244812857249794",
+        "name": "⊹ SUZUME ⊹🩵（寻回互fo）",
+        "pinned_tweet_id": "2125612904309490109",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2047879211168493568/1777087553",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131643487934431232/c0PsAeV3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1007,
+          "following_count": 815,
+          "like_count": 9864,
+          "listed_count": 2,
+          "media_count": 264,
+          "tweet_count": 4081
+        },
+        "url": "https://t.co/8Sfw0dOLQB",
+        "username": "aberyoheiabe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

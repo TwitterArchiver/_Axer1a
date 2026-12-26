@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2134990199385989570",
+    "created_at": "2026-12-21T12:31:44.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T13:31:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2134990199385989570"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/rainmoex/statu…",
+          "end": 83,
+          "expanded_url": "https://twitter.com/rainmoex/status/2134976773888827549",
+          "start": 60,
+          "url": "https://t.co/zIiKOL4LJH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134990199385989570",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134976773888827549",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我的最佳赏味期就是半生不熟的时候，那个时候我懂礼貌、知进退、有情商、提供情绪价值，熟了以后我就是个说话欠揍的抽象神经病 https://t.co/zIiKOL4LJH"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2134990199385989570",
+        "created_at": "2026-12-21T12:31:44.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T13:31:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134990199385989570"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/rainmoex/statu…",
+              "end": 83,
+              "expanded_url": "https://twitter.com/rainmoex/status/2134976773888827549",
+              "start": 60,
+              "url": "https://t.co/zIiKOL4LJH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134990199385989570",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134976773888827549",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的最佳赏味期就是半生不熟的时候，那个时候我懂礼貌、知进退、有情商、提供情绪价值，熟了以后我就是个说话欠揍的抽象神经病 https://t.co/zIiKOL4LJH"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1286575177959010304",
+        "conversation_id": "2134976773888827549",
+        "created_at": "2026-12-21T11:38:23.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T12:38:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134976773888827549"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mizauka_/statu…",
+              "end": 83,
+              "expanded_url": "https://twitter.com/mizauka_/status/2134967025248428205",
+              "start": 60,
+              "url": "https://t.co/EH8YtzX3Tw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134976773888827549",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 58,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134967025248428205",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我的最佳赏味期就是半生不熟的时候，那个时候我懂礼貌、知进退、有情商、提供情绪价值，熟了以后我就是个说话欠揍的抽象神经病 https://t.co/EH8YtzX3Tw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "/",
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2134990199385989570",
+        "name": "-1",
+        "pinned_tweet_id": "2134278373925105973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1142,
+          "following_count": 2131,
+          "like_count": 106421,
+          "listed_count": 0,
+          "media_count": 483,
+          "tweet_count": 6212
+        },
+        "url": "",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-24T08:13:32.000Z",
+        "description": "男的",
+        "id": "1286575177959010304",
+        "is_identity_verified": false,
+        "location": "你家门口",
+        "most_recent_tweet_id": "2134976773888827549",
+        "name": "シュー",
+        "pinned_tweet_id": "2107870723947868362",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1286575177959010304/1720965535",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103278819721555968/kfpYKtVK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 340,
+          "like_count": 15569,
+          "listed_count": 0,
+          "media_count": 110,
+          "tweet_count": 835
+        },
+        "url": "",
+        "username": "rainmoex",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

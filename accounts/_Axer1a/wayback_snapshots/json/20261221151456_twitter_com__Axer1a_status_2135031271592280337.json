@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2135026527054233835",
+    "created_at": "2026-12-21T15:14:56.000Z",
+    "display_text_range": [
+      16,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-21T16:14:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135031271592280337"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2007064047255207937",
+          "start": 0,
+          "username": "wushibirch8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135031271592280337",
+    "in_reply_to_user_id": "2007064047255207937",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135026527054233835",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wushibirch8964 这面皮有没有链接"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3060,
+        "media_key": "3_2135026485790654465",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEjRueaQAEHDyG.jpg",
+        "width": 4080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2135026527054233835",
+        "created_at": "2026-12-21T15:14:56.000Z",
+        "display_text_range": [
+          16,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T16:14:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135031271592280337"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2007064047255207937",
+              "start": 0,
+              "username": "wushibirch8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135031271592280337",
+        "in_reply_to_user_id": "2007064047255207937",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135026527054233835",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wushibirch8964 这面皮有没有链接"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135026485790654465"
+          ]
+        },
+        "author_id": "2007064047255207937",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2135026527054233835",
+        "created_at": "2026-12-21T14:56:05.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T15:56:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135026527054233835"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uC8V2DfP0h",
+              "end": 32,
+              "expanded_url": "https://x.com/wushibirch8964/status/2135026527054233835/photo/1",
+              "media_key": "3_2135026485790654465",
+              "start": 9,
+              "url": "https://t.co/uC8V2DfP0h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135026527054233835",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2135026485790654465"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 22,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "四洛克和红油面皮 https://t.co/uC8V2DfP0h"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "/",
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2135031271592280337",
+        "name": "-1",
+        "pinned_tweet_id": "2134278373925105973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1142,
+          "following_count": 2134,
+          "like_count": 106438,
+          "listed_count": 0,
+          "media_count": 483,
+          "tweet_count": 6214
+        },
+        "url": "",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-02T12:19:18.000Z",
+        "description": "我是谁不重要。\n非二元/💊/🩸/🎨",
+        "id": "2007064047255207937",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2135029816093225089",
+        "name": "birch",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2007064047255207937/1780351492",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082883347962114048/sG8W5cnm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 139,
+          "following_count": 274,
+          "like_count": 3474,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 442
+        },
+        "url": "",
+        "username": "wushibirch8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

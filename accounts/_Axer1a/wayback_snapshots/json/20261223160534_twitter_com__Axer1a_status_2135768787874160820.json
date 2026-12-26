@@ -1,0 +1,206 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2135766706362745032",
+    "created_at": "2026-12-23T16:05:34.000Z",
+    "display_text_range": [
+      10,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-23T17:05:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135768787874160820"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1286575177959010304",
+          "start": 0,
+          "username": "rainmoex"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135768787874160820",
+    "in_reply_to_user_id": "1286575177959010304",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135766706362745032",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rainmoex 1"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2135766706362745032",
+        "created_at": "2026-12-23T16:05:34.000Z",
+        "display_text_range": [
+          10,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T17:05:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135768787874160820"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1286575177959010304",
+              "start": 0,
+              "username": "rainmoex"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135768787874160820",
+        "in_reply_to_user_id": "1286575177959010304",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135766706362745032",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rainmoex 1"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1286575177959010304",
+        "conversation_id": "2135766706362745032",
+        "created_at": "2026-12-23T15:57:18.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T16:57:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135766706362745032"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2135766706362745032",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 56,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "谁来和我聊天！可以直接dm哦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "/",
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2135768787874160820",
+        "name": "-1",
+        "pinned_tweet_id": "2134278373925105973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1144,
+          "following_count": 2151,
+          "like_count": 107135,
+          "listed_count": 0,
+          "media_count": 485,
+          "tweet_count": 6241
+        },
+        "url": "",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-24T08:13:32.000Z",
+        "description": "男的",
+        "id": "1286575177959010304",
+        "is_identity_verified": false,
+        "location": "你家门口",
+        "most_recent_tweet_id": "2135767176556752946",
+        "name": "シュー",
+        "pinned_tweet_id": "2107870723947868362",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1286575177959010304/1720965535",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103278819721555968/kfpYKtVK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 333,
+          "following_count": 359,
+          "like_count": 16282,
+          "listed_count": 0,
+          "media_count": 112,
+          "tweet_count": 861
+        },
+        "url": "",
+        "username": "rainmoex",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

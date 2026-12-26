@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2135289894885105664"
+      ],
+      "media_source_tweet_id": [
+        "2135289901973447075"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2135726019734827274",
+    "created_at": "2026-12-23T13:15:37.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-23T14:15:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135726019734827274"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2025236759362371585",
+          "start": 3,
+          "username": "0324mnhx"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XluULum0HT",
+          "end": 51,
+          "expanded_url": "https://x.com/0324mnhx/status/2135289901973447075/photo/1",
+          "media_key": "3_2135289894885105664",
+          "start": 28,
+          "url": "https://t.co/XluULum0HT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135726019734827274",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2135289894885105664"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 714
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135289901973447075",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @0324mnhx: krn\n⚠︎女装　尊厳破壊 https://t.co/XluULum0HT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2135289894885105664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaIS2J0boAAfb_V.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135289894885105664"
+          ],
+          "media_source_tweet_id": [
+            "2135289901973447075"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2135726019734827274",
+        "created_at": "2026-12-23T13:15:37.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T14:15:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135726019734827274"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2025236759362371585",
+              "start": 3,
+              "username": "0324mnhx"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XluULum0HT",
+              "end": 51,
+              "expanded_url": "https://x.com/0324mnhx/status/2135289901973447075/photo/1",
+              "media_key": "3_2135289894885105664",
+              "start": 28,
+              "url": "https://t.co/XluULum0HT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135726019734827274",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2135289894885105664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 714
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135289901973447075",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @0324mnhx: krn\n⚠︎女装　尊厳破壊 https://t.co/XluULum0HT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135289894885105664"
+          ]
+        },
+        "author_id": "2025236759362371585",
+        "conversation_id": "2135289901973447075",
+        "created_at": "2026-12-22T08:22:39.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T09:22:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135289901973447075"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XluULum0HT",
+              "end": 37,
+              "expanded_url": "https://x.com/0324mnhx/status/2135289901973447075/photo/1",
+              "media_key": "3_2135289894885105664",
+              "start": 14,
+              "url": "https://t.co/XluULum0HT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135289901973447075",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2135289894885105664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2162,
+          "impression_count": 257030,
+          "like_count": 9548,
+          "quote_count": 26,
+          "reply_count": 16,
+          "retweet_count": 714
+        },
+        "reply_settings": "everyone",
+        "text": "krn\n⚠︎女装　尊厳破壊 https://t.co/XluULum0HT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "/",
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2135726019734827274",
+        "name": "-1",
+        "pinned_tweet_id": "2134278373925105973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1142,
+          "following_count": 2144,
+          "like_count": 107112,
+          "listed_count": 0,
+          "media_count": 485,
+          "tweet_count": 6238
+        },
+        "url": "",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-21T15:51:25.000Z",
+        "description": "成人済み 腐 お人形遊び楽しい\nｳｪﾌﾞﾎﾞ→ https://t.co/WacJ4P3I78",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "wavebox.me/wave/6iw1u99qx…",
+                "end": 47,
+                "expanded_url": "https://wavebox.me/wave/6iw1u99qxwbjhzm2/",
+                "start": 24,
+                "url": "https://t.co/WacJ4P3I78"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/a14d6368-1340-…",
+                "end": 23,
+                "expanded_url": "https://lit.link/a14d6368-1340-4b73-b866-f3c85c52040e",
+                "start": 0,
+                "url": "https://t.co/mYl4DwgY4l"
+              }
+            ]
+          }
+        },
+        "id": "2025236759362371585",
+        "is_identity_verified": false,
+        "location": "霧野蘭丸に大敗",
+        "most_recent_tweet_id": "2135696657081901328",
+        "name": "まつり",
+        "pinned_tweet_id": "2102366228673421364",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2025236759362371585/1783498672",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103764162581331968/d-Lzfs9z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 720,
+          "following_count": 30,
+          "like_count": 428,
+          "listed_count": 1,
+          "media_count": 32,
+          "tweet_count": 300
+        },
+        "url": "https://t.co/mYl4DwgY4l",
+        "username": "0324mnhx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115437018205589505"
+      ],
+      "media_source_tweet_id": [
+        "2115437022559314191"
+      ]
+    },
+    "author_id": "1494669485214633984",
+    "conversation_id": "2135724280654799150",
+    "created_at": "2026-12-23T13:08:43.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-23T14:08:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135724280654799150"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2026948490564444160",
+          "start": 3,
+          "username": "meiro_4949"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6bnWOI6aRK",
+          "end": 53,
+          "expanded_url": "https://x.com/meiro_4949/status/2115437022559314191/photo/1",
+          "media_key": "3_2115437018205589505",
+          "start": 30,
+          "url": "https://t.co/6bnWOI6aRK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135724280654799150",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2115437018205589505"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 542
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115437022559314191",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @meiro_4949: 愛されてなさそう系oc資料 https://t.co/6bnWOI6aRK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2021,
+        "media_key": "3_2115437018205589505",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVuKwo7bEAE0Yun.jpg",
+        "width": 1545
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115437018205589505"
+          ],
+          "media_source_tweet_id": [
+            "2115437022559314191"
+          ]
+        },
+        "author_id": "1494669485214633984",
+        "conversation_id": "2135724280654799150",
+        "created_at": "2026-12-23T13:08:43.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T14:08:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135724280654799150"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2026948490564444160",
+              "start": 3,
+              "username": "meiro_4949"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6bnWOI6aRK",
+              "end": 53,
+              "expanded_url": "https://x.com/meiro_4949/status/2115437022559314191/photo/1",
+              "media_key": "3_2115437018205589505",
+              "start": 30,
+              "url": "https://t.co/6bnWOI6aRK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135724280654799150",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115437018205589505"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 542
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115437022559314191",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @meiro_4949: 愛されてなさそう系oc資料 https://t.co/6bnWOI6aRK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115437018205589505"
+          ]
+        },
+        "author_id": "2026948490564444160",
+        "conversation_id": "2115437022559314191",
+        "created_at": "2026-10-28T13:34:23.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T14:34:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115437022559314191"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6bnWOI6aRK",
+              "end": 37,
+              "expanded_url": "https://x.com/meiro_4949/status/2115437022559314191/photo/1",
+              "media_key": "3_2115437018205589505",
+              "start": 14,
+              "url": "https://t.co/6bnWOI6aRK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115437022559314191",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115437018205589505"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2021,
+          "impression_count": 467808,
+          "like_count": 7690,
+          "quote_count": 87,
+          "reply_count": 12,
+          "retweet_count": 542
+        },
+        "reply_settings": "everyone",
+        "text": "愛されてなさそう系oc資料 https://t.co/6bnWOI6aRK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "/",
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2135724280654799150",
+        "name": "-1",
+        "pinned_tweet_id": "2134278373925105973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1142,
+          "following_count": 2143,
+          "like_count": 107108,
+          "listed_count": 0,
+          "media_count": 485,
+          "tweet_count": 6236
+        },
+        "url": "",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-26T09:16:43.000Z",
+        "description": "一次創作/妄想\n自我:@rainy_m49\nSkeb:https://t.co/Z1zquBj3y9",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 11,
+                "username": "rainy_m49"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "skeb.jp/@meiro4949",
+                "end": 50,
+                "expanded_url": "https://skeb.jp/@meiro4949",
+                "start": 27,
+                "url": "https://t.co/Z1zquBj3y9"
+              }
+            ]
+          }
+        },
+        "id": "2026948490564444160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2135717917878866021",
+        "name": "めいろ",
+        "pinned_tweet_id": "2116546868348149764",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028706841904193536/X2SkcfVK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2050,
+          "following_count": 195,
+          "like_count": 4521,
+          "listed_count": 7,
+          "media_count": 45,
+          "tweet_count": 1244
+        },
+        "url": "",
+        "username": "meiro_4949",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

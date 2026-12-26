@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2135115636586267104",
+    "created_at": "2026-12-22T06:18:05.000Z",
+    "display_text_range": [
+      9,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T07:18:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135258555460854073"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1227149611166363648",
+          "start": 0,
+          "username": "frshuov"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135258555460854073",
+    "in_reply_to_user_id": "1227149611166363648",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135115636586267104",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@frshuov xdi8 aho"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2135115636586267104",
+        "created_at": "2026-12-22T06:18:05.000Z",
+        "display_text_range": [
+          9,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T07:18:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135258555460854073"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1227149611166363648",
+              "start": 0,
+              "username": "frshuov"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135258555460854073",
+        "in_reply_to_user_id": "1227149611166363648",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135115636586267104",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@frshuov xdi8 aho"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1227149611166363648",
+        "conversation_id": "2135115636586267104",
+        "created_at": "2026-12-21T20:50:10.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T21:50:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135115636586267104"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/SouthChizi/sta…",
+              "end": 170,
+              "expanded_url": "https://twitter.com/SouthChizi/status/2135064591503896854",
+              "start": 147,
+              "url": "https://t.co/rQddO7v2MX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135115636586267104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "A：我是玩人造语言的。\nB：啊，我也是……哈哈。\nC：哇，你们也是？！\nD：我们好好相处吧！\nE：好啊！\n\n然而，这五个人却无法成为朋友。\n\nA 是搞 oc 和架空世界的，为了他世界的文化煞费苦心设定了文化语境和语言的共时历时关系，然后把这些语言藏到他的小说或者 rpg 游戏里面当彩蛋\n\nB 是造国际辅助语的，总想着让自己的语言 Liberish 取代英语成为新的世界通用语，目前语法迭代到了第七版，一开始为了易学设定的四百个词根表扩充到七百又扩充到了一千八，每个词根还能衍生出十二种变体\n\nC 是造语学习者，一开始是学世界语入的坑，后来还学了道本语和 Lojban，社区的新造语也想看一下，最大的梦想是学 Ithkuil 但是拼尽全力连描述这东西的语法书都看不完\n\nD 是语言爱好者，造语纯粹为了好玩以及配合语言学学习，有的时候突然喜欢几个语法范畴就塞进一个造语，造出几个例句玩玩。然后这门语言就扔一边了，他从来懒得造词汇\n\nE 是整活的，出了什么新游戏就给里面的国家造一个语，用互联网热梗拆碎了套一个其他语言的皮，主打一个蹭热度\n\n哦，还有旁边几位一直跃跃欲试想要插话的 F，G 和 H，他们分别是说黑话的、玩字体的和玩古典密码的。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 2933,
+          "like_count": 60,
+          "quote_count": 5,
+          "reply_count": 3,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135064591503896854",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "A：我是玩人造语言的。\nB：啊，我也是……哈哈。\nC：哇，你们也是？！\nD：我们好好相处吧！\nE：好啊！\n\n然而，这五个人却无法成为朋友。\n\nA 是搞 oc 和架空世界的，为了他世界的文化煞费苦心设定了文化语境和语言的共时历时关系，然后把这些语言藏到他的小说或者 rpg 游戏里面当彩蛋\n\nB https://t.co/rQddO7v2MX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "/",
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2135258555460854073",
+        "name": "-1",
+        "pinned_tweet_id": "2134278373925105973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1141,
+          "following_count": 2135,
+          "like_count": 106522,
+          "listed_count": 0,
+          "media_count": 483,
+          "tweet_count": 6221
+        },
+        "url": "",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-11T08:37:33.000Z",
+        "description": "Mitsuki=三月 (Tam Nguyệt; 미츠키/삼월 🆗) \nLinguistics / Conlang / Software / VRChat / Otaku\nINTP💚5w4-sp/sx-594♊ILI(INTp)🆎RCuaI\n🌐中/Eng/に/tok/Epo/Ind/Aynu",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mi.suwi.la",
+                "end": 23,
+                "expanded_url": "https://mi.suwi.la",
+                "start": 0,
+                "url": "https://t.co/91IeLmxnuy"
+              }
+            ]
+          }
+        },
+        "id": "1227149611166363648",
+        "is_identity_verified": true,
+        "location": "Your Heart❤️",
+        "most_recent_tweet_id": "2135245312168177859",
+        "name": "Mitsuki3",
+        "pinned_tweet_id": "2117171942734369068",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1227149723036815360/QhefWSTk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 61,
+          "following_count": 192,
+          "like_count": 2105,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 419
+        },
+        "url": "https://t.co/91IeLmxnuy",
+        "username": "frshuov",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

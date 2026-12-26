@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1494669485214633984",
+    "conversation_id": "2135042991190622229",
+    "created_at": "2026-12-22T05:14:50.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-22T06:14:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135242638832083369"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1903653228291694592",
+          "start": 0,
+          "username": "uink1125"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135242638832083369",
+    "in_reply_to_user_id": "1903653228291694592",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135042991190622229",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@uink1125 生日快乐"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2135042952225607680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEyQMub0AA00GF.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2135042965697695744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEyQ-6bkAAHWfc.jpg",
+        "width": 1373
+      },
+      {
+        "height": 4020,
+        "media_key": "3_2135042977231937536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HaEyRp4aIAA0ppK.jpg",
+        "width": 2050
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1494669485214633984",
+        "conversation_id": "2135042991190622229",
+        "created_at": "2026-12-22T05:14:50.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T06:14:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135242638832083369"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1903653228291694592",
+              "start": 0,
+              "username": "uink1125"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135242638832083369",
+        "in_reply_to_user_id": "1903653228291694592",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135042991190622229",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@uink1125 生日快乐"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2135042952225607680",
+            "3_2135042965697695744",
+            "3_2135042977231937536"
+          ]
+        },
+        "author_id": "1903653228291694592",
+        "conversation_id": "2135042991190622229",
+        "created_at": "2026-12-21T16:01:30.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-21T17:01:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135042991190622229"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oizPOjfmMR",
+              "end": 35,
+              "expanded_url": "https://x.com/uink1125/status/2135042991190622229/photo/1",
+              "media_key": "3_2135042952225607680",
+              "start": 12,
+              "url": "https://t.co/oizPOjfmMR"
+            },
+            {
+              "display_url": "pic.x.com/oizPOjfmMR",
+              "end": 35,
+              "expanded_url": "https://x.com/uink1125/status/2135042991190622229/photo/2",
+              "media_key": "3_2135042965697695744",
+              "start": 12,
+              "url": "https://t.co/oizPOjfmMR"
+            },
+            {
+              "display_url": "pic.x.com/oizPOjfmMR",
+              "end": 35,
+              "expanded_url": "https://x.com/uink1125/status/2135042991190622229/photo/3",
+              "media_key": "3_2135042977231937536",
+              "start": 12,
+              "url": "https://t.co/oizPOjfmMR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135042991190622229",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2135042952225607680"
+          },
+          {
+            "media_key": "3_2135042965697695744"
+          },
+          {
+            "media_key": "3_2135042977231937536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1913,
+          "like_count": 78,
+          "quote_count": 0,
+          "reply_count": 37,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "祝自己18岁生日快乐！ https://t.co/oizPOjfmMR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-02-18T13:45:58.000Z",
+        "description": "/",
+        "id": "1494669485214633984",
+        "is_identity_verified": false,
+        "location": "0.9km",
+        "most_recent_tweet_id": "2135242638832083369",
+        "name": "-1",
+        "pinned_tweet_id": "2134278373925105973",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1494669485214633984/1772769378",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013226822813581312/IlFzii36_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1141,
+          "following_count": 2135,
+          "like_count": 106502,
+          "listed_count": 0,
+          "media_count": 483,
+          "tweet_count": 6215
+        },
+        "url": "",
+        "username": "_Axer1a",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-23T03:41:21.000Z",
+        "description": "jsb♀💟丨oder💊丨🔪🩸丨wmc丨08\n🩷欢迎扩列互fo丨你可以叫我橘子🍊！\n你喜欢我＝我喜欢你💖\n99可解锁纯绿电子宠物好友位\n请不要拿我的学历攻击我！\n没有小号…",
+        "id": "1903653228291694592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2135238431710339122",
+        "name": "Uink🦭",
+        "pinned_tweet_id": "2124767538366353869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903653228291694592/1794732044",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1944047487939174400/CpIRd1P2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2861,
+          "following_count": 656,
+          "like_count": 5362,
+          "listed_count": 2,
+          "media_count": 63,
+          "tweet_count": 674
+        },
+        "url": "",
+        "username": "uink1125",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
